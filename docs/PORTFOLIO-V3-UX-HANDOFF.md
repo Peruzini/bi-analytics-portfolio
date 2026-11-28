@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2I-A botão de limpeza refinado; R2I-B próximo | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2I-B tabela componentizada; R2I-C escopo a confirmar; reconciliação de grupos pendente | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -180,3 +180,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2I-A — botão Limpar filtros
 
 [PR #27](https://github.com/Peruzini/bi-analytics-portfolio/pull/27), commit `bb6327a`, branch `portfolio/v3-ux-03a1-r2ia-reset`. Superfície arredondada única, fundo e borda vinculados à COR Limpar Filtros, preenchimento interno desativado, label DAX e ação ClearAllSlicers preservados. Tipo isolado limpo via Ctrl+clique; combinação Tipo/Área retornou ao contexto geral, porém UIA manteve leitura antiga de Tipo até troca de aba. Todos os quatro filtros confirmados em Performance e Visão Executiva, contador zerado, salvamento confirmado. Teclado isolado não certificado; hover/pressed configurados sem homologação visual independente. Ícone opcional omitido. 20/20 testes, modelo e consultas intactos. PID 28156 permanece aberto. Próximo: **R2I-B — reconstrução da tabela operacional como componente de dados**, mantendo interação e legibilidade. Sem merge/deploy.
+
+## Atualização R2I-B — componente de dados
+
+[PR #28](https://github.com/Peruzini/bi-analytics-portfolio/pull/28), commit `f6fb7c6`, branch `portfolio/v3-ux-03a1-r2ib-table-component`. Grupo nativo com fundo arredondado, cartão DAX LBL Tabela Desempenho e tabela transparente. 1200×270, margem 16, título 14 pt, cabeçalho 12 pt, corpo 11 pt; oito ativos e total visíveis. Seleção Caminhão 01 confirmou KPIs 94,88%, 105,3 mil t, R$46,38/t. Tipo Caminhão: quatro linhas. Contexto geral restaurado e salvo, grupo e três filhos persistidos. 21/21 testes, 128 medidas, 152 regras e sete campos preservados. Sem reteste vazio/ordenação ou reabertura. Divergência preexistente: fonte tem sete grupos, cópia de revisão só registra o novo grupo da tabela; seis anteriores ausentes antes desta intervenção. Reconciliar com backup e revisão antes do aceite final; não substituir arquivos indiscriminadamente. PID 28156 aberto. Próximo: R2I-C — confirmar terceiro bloco (rodapé provisório), depois reconciliação de grupos e acabamento R2J. Sem merge/deploy.
