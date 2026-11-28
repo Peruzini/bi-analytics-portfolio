@@ -1,0 +1,253 @@
+{
+  "status": "Rounded native reset button implemented; single ctrl-click passed; combined reset verified visually and after page switch",
+  "base": "259243d",
+  "tests": 20,
+  "modelUnchanged": true,
+  "actionPreserved": true,
+  "nativeSavedSurface": true,
+  "single": {
+    "single": {
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos "
+        },
+        {
+          "name": "Tipo",
+          "value": "Caminhão "
+        },
+        {
+          "name": "Área",
+          "value": "Todos "
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos "
+        }
+      ],
+      "counter": [
+        "Filtros ativos, 1 filtro ativo cartão"
+      ]
+    },
+    "click": {
+      "state": {
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "Todos "
+          },
+          {
+            "name": "Tipo",
+            "value": "Todos "
+          },
+          {
+            "name": "Área",
+            "value": "Todos "
+          },
+          {
+            "name": "Equipamento",
+            "value": "Todos "
+          }
+        ],
+        "counter": [
+          "Filtros ativos, Sem filtros ativos cartão"
+        ]
+      },
+      "pass": true
+    }
+  },
+  "combined": {
+    "combined": {
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos "
+        },
+        {
+          "name": "Tipo",
+          "value": "Caminhão "
+        },
+        {
+          "name": "Área",
+          "value": "Mina Norte "
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos "
+        }
+      ],
+      "counter": [
+        "Filtros ativos, 2 filtros ativos cartão"
+      ]
+    },
+    "keyboard": {
+      "state": {
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "Todos "
+          },
+          {
+            "name": "Tipo",
+            "value": "Caminhão "
+          },
+          {
+            "name": "Área",
+            "value": "Todos "
+          },
+          {
+            "name": "Equipamento",
+            "value": "Todos "
+          }
+        ],
+        "counter": [
+          "Filtros ativos, Sem filtros ativos cartão"
+        ]
+      },
+      "pass": false
+    },
+    "clickFallback": {
+      "state": {
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "Todos "
+          },
+          {
+            "name": "Tipo",
+            "value": "Caminhão "
+          },
+          {
+            "name": "Área",
+            "value": "Todos "
+          },
+          {
+            "name": "Equipamento",
+            "value": "Todos "
+          }
+        ],
+        "counter": [
+          "Filtros ativos, Sem filtros ativos cartão"
+        ]
+      },
+      "pass": false
+    },
+    "final": {
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos "
+        },
+        {
+          "name": "Tipo",
+          "value": "Caminhão "
+        },
+        {
+          "name": "Área",
+          "value": "Todos "
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos "
+        }
+      ],
+      "counter": [
+        "Filtros ativos, Sem filtros ativos cartão"
+      ]
+    }
+  },
+  "verified": {
+    "performance": {
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos "
+        },
+        {
+          "name": "Tipo",
+          "value": "Todos "
+        },
+        {
+          "name": "Área",
+          "value": "Todos "
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos "
+        }
+      ],
+      "cards": [
+        "Utilização, 78,00% cartão",
+        "Produtividade (t/h), 9,38 cartão",
+        "Consumo (L/t), 7,62 cartão",
+        "Horas de operação, 107.742,0 cartão"
+      ]
+    },
+    "executive": {
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos "
+        },
+        {
+          "name": "Tipo",
+          "value": "Todos "
+        },
+        {
+          "name": "Área",
+          "value": "Todos "
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos "
+        }
+      ],
+      "cards": [
+        "Situação do desvio, FLEET cartão",
+        "Situação do desvio, Visão Executiva cartão",
+        "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+        "Situação do desvio, A N A L Y T I C S cartão",
+        "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+        "Situação do desvio, VISÕES ANALÍTICAS cartão",
+        "Situação do desvio, 01 / RESULTADO E META cartão",
+        "Filtros ativos, Sem filtros ativos cartão",
+        "Situação do desvio, Aderência à meta cartão",
+        "Situação do desvio, ◎ cartão",
+        "Situação do desvio, Desvio da meta cartão",
+        "Situação do desvio, Produção realizada cartão",
+        "Situação do desvio, Disponibilidade cartão",
+        "Situação do desvio, Custo unitário cartão",
+        "Aderência à meta, 98,00% cartão",
+        "Desvio da meta, -20.581,8 t cartão",
+        "Produção realizada, 1,01 mi t cartão",
+        "Disponibilidade, 98,55% cartão",
+        "Custo unitário, R$ 44,05 cartão",
+        "Situação do desvio, Déficit frente à meta cartão",
+        "Meta planejada, Meta: 1.030.760 t cartão",
+        "Contexto de disponibilidade, Disponibilidade física cartão",
+        "Unidade de custo, Por tonelada produzida cartão",
+        "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+        "Referência e desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+        "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+        "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+        "Situação do desvio, CASE DE PORTFÓLIO cartão",
+        "Situação do desvio, Ativos e produção cartão",
+        "Situação do desvio, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+      ]
+    }
+  },
+  "reviewPid": 28156,
+  "leftOpen": true,
+  "saved": true,
+  "captures": {
+    "ux-r2ia-initial.png": "58a8f5df4b358b548c04137c9fd0074328774708b45d81b1a8a563821e164560",
+    "ux-r2ia-active.png": "6a0a08e286552b35850c15a5e7fb60fb729f4550fa000b1b641d89d1d0dcc07d",
+    "ux-r2ia-after-combined.png": "3d2c3a7ca292e7ed199b2015568cedf2c5da5b498d0e6d69e03de0ebabc04541",
+    "ux-r2ia-final.png": "f16691fd38e58db8e2b642e8d1eacad63740cabdbf945b0858a44570b578d631"
+  },
+  "limitations": [
+    "Combined keyboard attempt returned full-context visual and zero counter but stale Type value in UIA; ctrl-click follow-up and tab switch verified all four Todos. Keyboard alone not certified.",
+    "Hover/pressed text states configured but visual differentiation not independently confirmed; optional icon omitted to keep compact label.",
+    "No fresh DAX regression; model and queries unchanged. No post-save reopen."
+  ]
+}
