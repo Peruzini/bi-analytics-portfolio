@@ -1,0 +1,143 @@
+{
+  "status": "Reopen passed; native movement partially certified",
+  "base": "3fcddbc",
+  "nativeMovementConfirmed": 1,
+  "nativeMovementInconclusive": 6,
+  "groupsAfterReopen": 7,
+  "childrenAfterReopen": 33,
+  "originalPositionsVerified": 59,
+  "rulesPreserved": 152,
+  "sourceMeasures": 128,
+  "oldPid": 28156,
+  "newPid": 2040,
+  "normalClose": true,
+  "leftOpen": true,
+  "firstMove": [
+    [
+      "a103d100000000000000",
+      {
+        "x": 216,
+        "y": 196,
+        "width": 300,
+        "height": 140,
+        "z": 0,
+        "tabOrder": 0
+      },
+      {
+        "x": 220,
+        "y": 196,
+        "z": 0,
+        "height": 140,
+        "width": 300,
+        "tabOrder": 0
+      }
+    ]
+  ],
+  "reopenUI": {
+    "pid": 2040,
+    "cards": [
+      "Situação do desvio, FLEET cartão",
+      "Situação do desvio, A N A L Y T I C S cartão",
+      "Situação do desvio, VISÕES ANALÍTICAS cartão",
+      "Situação do desvio, CASE DE PORTFÓLIO cartão",
+      "Situação do desvio, Ativos e produção cartão",
+      "Situação do desvio, Visão Executiva cartão",
+      "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+      "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+      "Situação do desvio, 01 / RESULTADO E META cartão",
+      "Filtros ativos, Sem filtros ativos cartão",
+      "Situação do desvio, Aderência à meta cartão",
+      "Situação do desvio, ◎ cartão",
+      "Aderência à meta, 98,00% cartão",
+      "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+      "Referência e desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+      "Situação do desvio, Desvio da meta cartão",
+      "Desvio da meta, -20.581,8 t cartão",
+      "Situação do desvio, Déficit frente à meta cartão",
+      "Situação do desvio, Produção realizada cartão",
+      "Produção realizada, 1,01 mi t cartão",
+      "Meta planejada, Meta: 1.030.760 t cartão",
+      "Situação do desvio, Disponibilidade cartão",
+      "Disponibilidade, 98,55% cartão",
+      "Contexto de disponibilidade, Disponibilidade física cartão",
+      "Situação do desvio, Custo unitário cartão",
+      "Custo unitário, R$ 44,05 cartão",
+      "Unidade de custo, Por tonelada produzida cartão",
+      "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+      "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+      "Situação do desvio, Desempenho por equipamento cartão",
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ],
+    "groups": [
+      "Tabela | Desempenho por equipamento",
+      "Navegação | Fleet Analytics",
+      "KPI | Padrão | Custo",
+      "KPI | Padrão | Disponibilidade",
+      "KPI | Contextual | Produção",
+      "KPI | Alerta | Desvio",
+      "KPI | Hero | Aderência"
+    ],
+    "filters": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Todos "
+      },
+      {
+        "name": "Área",
+        "value": "Todos "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ]
+  },
+  "movementAttempts": [
+    {
+      "pattern": "^KPI \\| Hero",
+      "pass": false,
+      "error": "spinner disappeared"
+    },
+    {
+      "pattern": "^KPI \\| Alerta",
+      "pass": false,
+      "error": "Missing expander"
+    },
+    {
+      "pattern": "^KPI \\| Contextual",
+      "pass": false,
+      "error": "Missing expander"
+    },
+    {
+      "pattern": "^KPI \\| Padr.o \\| Disponibilidade",
+      "pass": false,
+      "error": "Missing expander"
+    },
+    {
+      "pattern": "^KPI \\| Padr.o \\| Custo",
+      "pass": false,
+      "error": "Missing expander"
+    },
+    {
+      "pattern": "^Navega..o \\| Fleet",
+      "pass": false,
+      "error": "Missing expander"
+    },
+    {
+      "pattern": "^Tabela \\| Desempenho",
+      "pass": false,
+      "error": "Missing expander"
+    }
+  ],
+  "secondCycleGeometricChanges": [],
+  "limitations": [
+    "Native numeric position UI proved movement only for hero. Remaining six inconclusive due missing expander or unstable focus; no drag certified.",
+    "Hero restored via backed-up position and native reload; original 59 positions verified before and after reopening.",
+    "No new DAX regression; source definitions unchanged."
+  ],
+  "snapshotSha256": "eaf16368dd7fe6c0e6cb8c987f6805fc15afab0e5137a0e3b0138e2762e57eec"
+}
