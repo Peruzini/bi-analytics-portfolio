@@ -24,7 +24,7 @@ class FleetExecutiveUXContract(unittest.TestCase):
     def test_pilot_layout_and_delta_binding(self):
         page = load(PILOT / "page.json")
         visuals = [load(f) for f in PILOT.glob("visuals/*/visual.json")]
-        self.assertEqual(len(visuals), 56)
+        self.assertEqual(len(visuals), 59)
         delta = next(v for v in visuals if v["name"] == "a103a100000000000001")
         fields = [x["queryRef"] for role in delta["visual"]["query"]["queryState"].values() for x in role["projections"]]
         self.assertIn("Medidas.UX Desvio Exibicao", fields)
@@ -65,7 +65,7 @@ class FleetExecutiveUXContract(unittest.TestCase):
 
     def test_kpi_family_groups(self):
         visuals = [load(f) for f in PILOT.glob("visuals/*/visual.json")]
-        groups = [v for v in visuals if "visualGroup" in v and v["name"] != "a103f000000000000000"]
+        groups = [v for v in visuals if "visualGroup" in v and v["name"] not in ("a103f000000000000000","a103eb00000000000000")]
         self.assertEqual(len(groups), 5)
         self.assertEqual(sorted(g["position"]["width"] for g in groups), [180,180,240,252,300])
         for group in groups:
@@ -146,14 +146,14 @@ class FleetExecutiveUXContract(unittest.TestCase):
     def test_executive_labels(self):
         visuals=[load(f) for f in PILOT.glob("visuals/*/visual.json")]
         cards=[v for v in visuals if v.get("visual",{}).get("visualType")=="cardVisual" and v["visual"]["query"]["queryState"]["Data"]["projections"][0]["queryRef"].startswith("_UX_Design.")]
-        self.assertEqual(len(cards),19)
+        self.assertEqual(len(cards),20)
         for v in visuals:
             z=v.get("visual",{})
             if z.get("visualType")=="textbox":
                 self.assertFalse(any(r.get("value","").strip() for a in z["objects"]["general"][0]["properties"]["paragraphs"] for r in a.get("textRuns",[])))
             if z.get("visualType")=="slicer":
                 self.assertTrue(z["objects"]["header"][0]["properties"]["text"]["expr"]["Measure"]["Property"].startswith("LBL Filtro "))
-        for id in ("8f9e4799e28920ec4893","b2050100000000000005","3ce9f418142478f499b7"):
+        for id in ("8f9e4799e28920ec4893","b2050100000000000005"):
             v=load(PILOT/"visuals"/id/"visual.json")["visual"]
             self.assertEqual(v["visualContainerObjects"]["title"][0]["properties"]["text"]["expr"]["Measure"]["Expression"]["SourceRef"]["Entity"],"_UX_Design")
         self.assertEqual(load(PILOT/"visuals/a103a100000000000007/visual.json")["visual"]["objects"]["text"][1]["properties"]["text"]["expr"]["Measure"]["Property"],"LBL Limpar Filtros")
@@ -166,3 +166,18 @@ class FleetExecutiveUXContract(unittest.TestCase):
         self.assertEqual(sum(r["type"]=="DataFilter" for r in inbound),4)
         self.assertEqual(sum(r["type"]=="NoFilter" for r in inbound),4)
         self.assertEqual(len(rules),152)
+
+    def test_operational_table_component(self):
+        group=load(PILOT/"visuals/a103eb00000000000000/visual.json")
+        self.assertEqual(group["visualGroup"]["groupMode"],"ScaleMode")
+        children=[load(f) for f in PILOT.glob("visuals/*/visual.json") if load(f).get("parentGroupName")==group["name"]]
+        self.assertEqual(len(children),3)
+        title=next(v for v in children if v["name"]=="a103eb00000000000002")
+        self.assertEqual(title["visual"]["query"]["queryState"]["Data"]["projections"][0]["queryRef"],"_UX_Design.LBL Tabela Desempenho")
+        table=next(v for v in children if v["name"]=="3ce9f418142478f499b7")
+        for k in ("background","border","title"):
+            self.assertEqual(val(table["visual"]["visualContainerObjects"][k][0]["properties"]["show"]),"false")
+        self.assertEqual(title["position"]["y"]+title["position"]["height"],table["position"]["y"])
+        self.assertEqual(table["position"]["x"],16)
+        self.assertLessEqual(table["position"]["y"]+table["position"]["height"],270)
+        self.assertEqual(sum(float(val(a["properties"]["value"])[:-1]) for a in table["visual"]["objects"]["columnWidth"]),1148)
