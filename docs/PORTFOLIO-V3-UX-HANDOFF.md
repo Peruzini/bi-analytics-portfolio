@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2I-D sete grupos reconciliados, selecionáveis e salvos; arraste/reabertura pendentes | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2I-D1 reabertura aprovada; movimento nativo 1/7, seis inconclusivos | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -192,3 +192,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2I-D — reconciliação dos grupos nativos
 
 [PR #30](https://github.com/Peruzini/bi-analytics-portfolio/pull/30), commit `3fcddbc`, branch `portfolio/v3-ux-03a1-r2id-groups`. Fonte já tinha sete grupos; revisão tinha apenas a tabela. Backup local `ux-r2id-backup-review`, seis grupos e 30 vínculos restaurados sem alterar campos ou estilos dos filhos; sete grupos/33 filhos e geometria relativa conferidos após salvar. Seleção individual e expansão 7/7 no painel; tabela por clique físico. Tabela atualiza KPIs; Performance via Ctrl+Enter após Ctrl+clique não confirmado. Contexto geral salvo, PID 28156 aberto. 23/23 testes, 128 medidas, 152 regras; seis consultas com active:true nativo normalizado. Z/tabOrder dos grupos derivados das camadas da revisão; outras diferenças de formatação não reconciliadas. Deslocamento temporário por PBIR revertido, UIA não confirmou movimento; arraste real e reabertura pendentes. Próximo: **R2I-D1 — homologar movimento reversível e persistência após reabertura, com autorização para fechar/reabrir**, antes do acabamento R2J. Sem merge/deploy.
+
+## Atualização R2I-D1 — movimento e reabertura
+
+[PR #31](https://github.com/Peruzini/bi-analytics-portfolio/pull/31), commit `7af960b`, branch `portfolio/v3-ux-03a1-r2id1-reopen`. Autorização inferida da solicitação de execução R2I-D1. KPI mestre movido nativamente de x=216 para 220, confirmado no arquivo salvo, filhos sem alterações geométricas. Restauração via backup/reload e salvamento; 59 posições originais verificadas. Seis grupos restantes com automação inconclusiva (painel de posição/foco), sem certificação de arraste. Fechamento normal PID 28156 e reabertura do mesmo PBIP PID 2040; sete grupos no painel Seleção, 33 vínculos preservados, quatro filtros Todos, contador zero, aderência 98%. 23/23 testes; 152 interações preservadas; sem novo DAX. Backup local `ux-r2id1-backup`. Power BI aberto. Próximo: **R2J — acabamento visual premium e revisão de aceite**, mantendo movimentação dos seis grupos como ressalva para teste manual dirigido antes do aceite definitivo; não repetir automação instável indiscriminadamente. Sem merge/deploy.
