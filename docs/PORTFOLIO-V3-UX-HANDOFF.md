@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2H1 navegação executiva e sincronização homologadas; reset intermitente; R2I-A próximo | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2I-A botão de limpeza refinado; R2I-B próximo | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -176,3 +176,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2H1 — gate funcional executivo
 
 [PR #26](https://github.com/Peruzini/bi-analytics-portfolio/pull/26), commit `259243d`, branch `portfolio/v3-ux-03a1-r2h-functional`. Três ações de saída do menu executivo aprovadas (Performance/Criticidade Ctrl+clique, Manutenção Ctrl+Enter); período/equipamento sincronizados nos três destinos. Tipo/área confirmados nas quatro páginas via abas. Retorno via abas, não matriz exaustiva dos menus. Correção de dois eixos em toneladas persistida após salvar. 20/20 testes; modelo e consultas intactos, regressão anterior reaproveitada. Instância anterior encerrada; projeto salvo reaberto em PID 28156, mantido aberto. Reset global intermitente nesta rodada; quatro seleções removidas individualmente, Todos/Sem filtros ativos confirmado, salvamento confirmado. Não houve reabertura após o salvamento final. Próximo: **R2I-A — redesign e homologação do botão Limpar filtros**, seguido da tabela R2I-B e terceiro bloco a confirmar. Sem merge/deploy.
+
+## Atualização R2I-A — botão Limpar filtros
+
+[PR #27](https://github.com/Peruzini/bi-analytics-portfolio/pull/27), commit `bb6327a`, branch `portfolio/v3-ux-03a1-r2ia-reset`. Superfície arredondada única, fundo e borda vinculados à COR Limpar Filtros, preenchimento interno desativado, label DAX e ação ClearAllSlicers preservados. Tipo isolado limpo via Ctrl+clique; combinação Tipo/Área retornou ao contexto geral, porém UIA manteve leitura antiga de Tipo até troca de aba. Todos os quatro filtros confirmados em Performance e Visão Executiva, contador zerado, salvamento confirmado. Teclado isolado não certificado; hover/pressed configurados sem homologação visual independente. Ícone opcional omitido. 20/20 testes, modelo e consultas intactos. PID 28156 permanece aberto. Próximo: **R2I-B — reconstrução da tabela operacional como componente de dados**, mantendo interação e legibilidade. Sem merge/deploy.
