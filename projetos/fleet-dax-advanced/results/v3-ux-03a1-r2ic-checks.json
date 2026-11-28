@@ -1,0 +1,42 @@
+{
+  "status": "Native semantic footer rendered and saved",
+  "base": "f6fb7c6",
+  "tests": 22,
+  "measuresPreserved": 128,
+  "rulesPreserved": 152,
+  "modelUnchanged": true,
+  "queryUnchanged": true,
+  "positionUnchanged": true,
+  "nativeSaveVerified": true,
+  "nativeUI": {
+    "note": [
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ],
+    "filters": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Todos "
+      },
+      {
+        "name": "Área",
+        "value": "Todos "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ]
+  },
+  "reviewPid": 28156,
+  "leftOpen": true,
+  "snapshotSha256": "92678d88239cc7ec3cb467614818f67e34b9a12e5713bdeeb0598bc3136f449b",
+  "limitations": [
+    "Single native card instead of a group; no extra measures. Padding configured 16D but rendered inset appears smaller.",
+    "Snapshot taken before correction of hidden accessibility label; UIA subsequently verified corrected label and save.",
+    "No fresh DAX regression, filtered UI or post-save reopen. Previous six-group divergence remains unresolved."
+  ]
+}
