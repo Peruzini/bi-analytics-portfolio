@@ -1,0 +1,503 @@
+{
+  "status": "Executive outbound navigation and representative four-field cross-page synchronization passed; reset automation intermittent",
+  "base": "6c93dd5",
+  "tests": 20,
+  "axisChanges": 2,
+  "nativeSavedAxesVerified": true,
+  "navigation": {
+    "initial": {
+      "cards": [
+        "Situação do desvio, FLEET cartão",
+        "Situação do desvio, A N A L Y T I C S cartão",
+        "Situação do desvio, VISÕES ANALÍTICAS cartão",
+        "Situação do desvio, CASE DE PORTFÓLIO cartão",
+        "Situação do desvio, Ativos e produção cartão",
+        "Situação do desvio, Visão Executiva cartão",
+        "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+        "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+        "Situação do desvio, 01 / RESULTADO E META cartão",
+        "Filtros ativos, 2 filtros ativos cartão",
+        "Situação do desvio, Aderência à meta cartão",
+        "Situação do desvio, ◎ cartão",
+        "Aderência à meta, 94,99% cartão",
+        "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+        "Referência e desvio em pontos percentuais, -5,01 p.p. · Abaixo cartão",
+        "Situação do desvio, Desvio da meta cartão",
+        "Desvio da meta, -236,3 t cartão",
+        "Situação do desvio, Déficit frente à meta cartão",
+        "Situação do desvio, Produção realizada cartão",
+        "Produção realizada, 4,5 mil t cartão",
+        "Meta planejada, Meta: 4.712 t cartão",
+        "Situação do desvio, Disponibilidade cartão",
+        "Disponibilidade, 99,19% cartão",
+        "Contexto de disponibilidade, Disponibilidade física cartão",
+        "Situação do desvio, Custo unitário cartão",
+        "Custo unitário, R$ 45,35 cartão",
+        "Unidade de custo, Por tonelada produzida cartão",
+        "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+        "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+        "Situação do desvio, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+      ],
+      "page": [
+        "Otimizado para dispositivos móveis Visão Executiva"
+      ],
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "2025-01 ",
+          "children": [
+            "2025-01",
+            ""
+          ]
+        },
+        {
+          "name": "Tipo",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Área",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Equipamento",
+          "value": "Caminhão 01 ",
+          "children": [
+            "Caminhão 01",
+            ""
+          ]
+        }
+      ]
+    },
+    "performance": {
+      "state": {
+        "cards": [
+          "Utilização, 77,51% cartão",
+          "Produtividade (t/h), 7,82 cartão",
+          "Consumo (L/t), 8,11 cartão",
+          "Horas de operação, 572,0 cartão"
+        ],
+        "page": [
+          "Otimizado para dispositivos móveis Performance da Frota"
+        ],
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "2025-01 ",
+            "children": [
+              "2025-01",
+              ""
+            ]
+          },
+          {
+            "name": "Tipo",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Área",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Equipamento",
+            "value": "Caminhão 01 ",
+            "children": [
+              "Caminhão 01",
+              ""
+            ]
+          }
+        ]
+      },
+      "method": "ctrl-click"
+    },
+    "maintenance": {
+      "state": {
+        "cards": [
+          "MTBF (h), -- cartão",
+          "MTTR (h), -- cartão",
+          "Falhas corretivas, 0 cartão",
+          "Horas de manutenção, 6,0 cartão"
+        ],
+        "page": [
+          "Otimizado para dispositivos móveis Manutenção & Pareto"
+        ],
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "2025-01 ",
+            "children": [
+              "2025-01",
+              ""
+            ]
+          },
+          {
+            "name": "Tipo",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Área",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Equipamento",
+            "value": "Caminhão 01 ",
+            "children": [
+              "Caminhão 01",
+              ""
+            ]
+          }
+        ]
+      },
+      "method": "keyboard"
+    },
+    "criticality": {
+      "state": {
+        "cards": [
+          "Maior criticidade, 0,453 cartão",
+          "Disponibilidade, 99,19% cartão",
+          "Alta ou crítica, 0 cartão",
+          "Custo por tonelada, R$ 45,35 cartão"
+        ],
+        "page": [
+          "Otimizado para dispositivos móveis Criticidade"
+        ],
+        "slicers": [
+          {
+            "name": "Período",
+            "value": "2025-01 ",
+            "children": [
+              "2025-01",
+              ""
+            ]
+          },
+          {
+            "name": "Tipo",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Área",
+            "value": "Todos ",
+            "children": [
+              "Todos",
+              ""
+            ]
+          },
+          {
+            "name": "Equipamento",
+            "value": "Caminhão 01 ",
+            "children": [
+              "Caminhão 01",
+              ""
+            ]
+          }
+        ]
+      },
+      "method": "ctrl-click"
+    },
+    "return": {
+      "cards": [
+        "Situação do desvio, FLEET cartão",
+        "Situação do desvio, A N A L Y T I C S cartão",
+        "Situação do desvio, VISÕES ANALÍTICAS cartão",
+        "Situação do desvio, CASE DE PORTFÓLIO cartão",
+        "Situação do desvio, Ativos e produção cartão",
+        "Situação do desvio, Visão Executiva cartão",
+        "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+        "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+        "Situação do desvio, 01 / RESULTADO E META cartão",
+        "Filtros ativos, 2 filtros ativos cartão",
+        "Situação do desvio, Aderência à meta cartão",
+        "Situação do desvio, ◎ cartão",
+        "Aderência à meta, 94,99% cartão",
+        "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+        "Referência e desvio em pontos percentuais, -5,01 p.p. · Abaixo cartão",
+        "Situação do desvio, Desvio da meta cartão",
+        "Desvio da meta, -236,3 t cartão",
+        "Situação do desvio, Déficit frente à meta cartão",
+        "Situação do desvio, Produção realizada cartão",
+        "Produção realizada, 4,5 mil t cartão",
+        "Meta planejada, Meta: 4.712 t cartão",
+        "Situação do desvio, Disponibilidade cartão",
+        "Disponibilidade, 99,19% cartão",
+        "Contexto de disponibilidade, Disponibilidade física cartão",
+        "Situação do desvio, Custo unitário cartão",
+        "Custo unitário, R$ 45,35 cartão",
+        "Unidade de custo, Por tonelada produzida cartão",
+        "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+        "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+        "Situação do desvio, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+      ],
+      "page": [
+        "Otimizado para dispositivos móveis Visão Executiva"
+      ],
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "2025-01 ",
+          "children": [
+            "2025-01",
+            ""
+          ]
+        },
+        {
+          "name": "Tipo",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Área",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Equipamento",
+          "value": "Caminhão 01 ",
+          "children": [
+            "Caminhão 01",
+            ""
+          ]
+        }
+      ]
+    },
+    "final": {
+      "cards": [
+        "Situação do desvio, FLEET cartão",
+        "Situação do desvio, A N A L Y T I C S cartão",
+        "Situação do desvio, VISÕES ANALÍTICAS cartão",
+        "Situação do desvio, CASE DE PORTFÓLIO cartão",
+        "Situação do desvio, Ativos e produção cartão",
+        "Situação do desvio, Visão Executiva cartão",
+        "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+        "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+        "Situação do desvio, 01 / RESULTADO E META cartão",
+        "Filtros ativos, Sem filtros ativos cartão",
+        "Situação do desvio, Aderência à meta cartão",
+        "Situação do desvio, ◎ cartão",
+        "Aderência à meta, 98,00% cartão",
+        "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+        "Referência e desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+        "Situação do desvio, Desvio da meta cartão",
+        "Desvio da meta, -20.581,8 t cartão",
+        "Situação do desvio, Déficit frente à meta cartão",
+        "Situação do desvio, Produção realizada cartão",
+        "Produção realizada, 1,01 mi t cartão",
+        "Meta planejada, Meta: 1.030.760 t cartão",
+        "Situação do desvio, Disponibilidade cartão",
+        "Disponibilidade, 98,55% cartão",
+        "Contexto de disponibilidade, Disponibilidade física cartão",
+        "Situação do desvio, Custo unitário cartão",
+        "Custo unitário, R$ 44,05 cartão",
+        "Unidade de custo, Por tonelada produzida cartão",
+        "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+        "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+        "Situação do desvio, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+      ],
+      "page": [
+        "Otimizado para dispositivos móveis Visão Executiva"
+      ],
+      "slicers": [
+        {
+          "name": "Período",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Tipo",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Área",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        },
+        {
+          "name": "Equipamento",
+          "value": "Todos ",
+          "children": [
+            "Todos",
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "typeAreaSync": {
+    "before": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Todos "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "Executiva": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Mina Norte "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "Performance": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Mina Norte "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "Manuten": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Mina Norte "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "Criticidade": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Mina Norte "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "reset": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Caminhão "
+      },
+      {
+        "name": "Área",
+        "value": "Mina Norte "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ]
+  },
+  "finalCleared": [
+    {
+      "name": "Período",
+      "value": "Todos "
+    },
+    {
+      "name": "Tipo",
+      "value": "Todos "
+    },
+    {
+      "name": "Área",
+      "value": "Todos "
+    },
+    {
+      "name": "Equipamento",
+      "value": "Todos "
+    }
+  ],
+  "reviewPid": 28156,
+  "leftOpen": true,
+  "saved": true,
+  "limitations": [
+    "Previous instance had ended; reopened saved review without deleting recovery files.",
+    "Only executive outbound menu links to three other pages tested; returns via page tabs. Type/area sync verified through native tabs, not through menu actions.",
+    "ClearAllSlicers did not respond consistently during this run; four filters cleared individually and zero confirmed before saving. Prior R2G successful keyboard reset remains evidence of earlier run.",
+    "No fresh DAX regression because model and query definitions unchanged. No post-save close/reopen or exhaustive multi-selection test."
+  ]
+}
