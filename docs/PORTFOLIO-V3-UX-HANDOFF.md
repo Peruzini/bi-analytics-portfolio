@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2H parcial; padrão de componentes v2 registrado; R2H1 e três blocos visuais pendentes | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2H1 navegação executiva e sincronização homologadas; reset intermitente; R2I-A próximo | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -172,3 +172,7 @@ Nova norma: [Práticas de componentes Power BI v2](ux-v3/PRACTICAS-COMPONENTES-P
 Estado R2H: correção de escalas em dois gráficos (unidade 1 t, sem precisão forçada) renderizada em janeiro/2025 + Caminhão 01; Performance acionada uma vez com janela restaurada e Ctrl+Enter, período e equipamento confirmados no destino. Tentativas posteriores de Performance, Manutenção e Criticidade não confirmadas. Processo de automação anterior encerrado; sessão PID 24148 aberta, com alterações não salvas detectadas na última consulta. Candidato local `portfolio/v3-ux-03a1-r2h-functional` no worktree `fleet-ux03a1-r2h`, base `6c93dd5`, dois JSON de gráfico alterados, sem commit/push. A captura do usuário mostra Sem filtros ativos, mas não substitui a verificação de estado corrente. Não salvar alterações desconhecidas. PR #25 continua sendo última base remota confirmada para implementação.
 
 Ordem de continuidade: **R2H1** concluir homologação de navegação e sincronização, separar teste por botão e por aba, conferir estado, restaurar contexto geral, versionar a correção mesmo que haja ressalva explicitamente documentada; **R2I-A** redesenhar Limpar filtros; **R2I-B** reconstruir tabela como componente de dados; **R2I-C** confirmar e refinar a terceira região (provisoriamente nota metodológica). Depois acabamento final e aceite do piloto antes de expansão. Sem merge/deploy, sem fechar Power BI. Não repetir testes ou capturas sem motivo; uma captura final por bloco quando necessária. Esta atualização é documental, não representa execução dos três redesigns.
+
+## Atualização R2H1 — gate funcional executivo
+
+[PR #26](https://github.com/Peruzini/bi-analytics-portfolio/pull/26), commit `259243d`, branch `portfolio/v3-ux-03a1-r2h-functional`. Três ações de saída do menu executivo aprovadas (Performance/Criticidade Ctrl+clique, Manutenção Ctrl+Enter); período/equipamento sincronizados nos três destinos. Tipo/área confirmados nas quatro páginas via abas. Retorno via abas, não matriz exaustiva dos menus. Correção de dois eixos em toneladas persistida após salvar. 20/20 testes; modelo e consultas intactos, regressão anterior reaproveitada. Instância anterior encerrada; projeto salvo reaberto em PID 28156, mantido aberto. Reset global intermitente nesta rodada; quatro seleções removidas individualmente, Todos/Sem filtros ativos confirmado, salvamento confirmado. Não houve reabertura após o salvamento final. Próximo: **R2I-A — redesign e homologação do botão Limpar filtros**, seguido da tabela R2I-B e terceiro bloco a confirmar. Sem merge/deploy.
