@@ -1,0 +1,239 @@
+{
+  "status": "Seven groups reconciled, selectable and persisted; physical movement and reopen pending",
+  "base": "45e57a5",
+  "sourceGroups": 7,
+  "restoredGroups": 6,
+  "restoredChildren": 30,
+  "childrenTotal": 33,
+  "visualsTotal": 59,
+  "tests": 23,
+  "modelUnchanged": true,
+  "measuresPreserved": 128,
+  "rulesPreserved": 152,
+  "sourceNativeGeometryMatch": true,
+  "normalizedNativeActiveProjections": [
+    "18ff10cbb80f8a8cb511",
+    "8f9e4799e28920ec4893",
+    "b2050100000000000001",
+    "b2050100000000000005",
+    "ca08750d692249f52488",
+    "d97c9b4796fa198fc28c"
+  ],
+  "reconciliation": [
+    {
+      "id": "a103d100000000000000",
+      "name": "KPI | Hero | Aderência",
+      "children": 7
+    },
+    {
+      "id": "a103d300000000000010",
+      "name": "KPI | Alerta | Desvio",
+      "children": 4
+    },
+    {
+      "id": "a103d300000000000020",
+      "name": "KPI | Contextual | Produção",
+      "children": 4
+    },
+    {
+      "id": "a103d300000000000030",
+      "name": "KPI | Padrão | Disponibilidade",
+      "children": 4
+    },
+    {
+      "id": "a103d300000000000040",
+      "name": "KPI | Padrão | Custo",
+      "children": 4
+    },
+    {
+      "id": "a103f000000000000000",
+      "name": "Navegação | Fleet Analytics",
+      "children": 7
+    }
+  ],
+  "selection": [
+    {
+      "name": "Tabela | Desempenho por equipamento",
+      "selected": false,
+      "expanded": "Expanded",
+      "childNames": [],
+      "physicalClickSelected": true
+    },
+    {
+      "name": "Navegação | Fleet Analytics",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    },
+    {
+      "name": "KPI | Padrão | Custo",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    },
+    {
+      "name": "KPI | Padrão | Disponibilidade",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    },
+    {
+      "name": "KPI | Contextual | Produção",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    },
+    {
+      "name": "KPI | Alerta | Desvio",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    },
+    {
+      "name": "KPI | Hero | Aderência",
+      "selected": true,
+      "expanded": "Expanded",
+      "childNames": []
+    }
+  ],
+  "actions": {
+    "navigation": [
+      "Otimizado para dispositivos móveis Visão Executiva"
+    ],
+    "before": [
+      "Situação do desvio, FLEET cartão",
+      "Situação do desvio, A N A L Y T I C S cartão",
+      "Situação do desvio, VISÕES ANALÍTICAS cartão",
+      "Situação do desvio, CASE DE PORTFÓLIO cartão",
+      "Situação do desvio, Ativos e produção cartão",
+      "Situação do desvio, Visão Executiva cartão",
+      "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+      "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+      "Situação do desvio, 01 / RESULTADO E META cartão",
+      "Filtros ativos, Sem filtros ativos cartão",
+      "Situação do desvio, Aderência à meta cartão",
+      "Situação do desvio, ◎ cartão",
+      "Aderência à meta, 98,00% cartão",
+      "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+      "Referência e desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+      "Situação do desvio, Desvio da meta cartão",
+      "Desvio da meta, -20.581,8 t cartão",
+      "Situação do desvio, Déficit frente à meta cartão",
+      "Situação do desvio, Produção realizada cartão",
+      "Produção realizada, 1,01 mi t cartão",
+      "Meta planejada, Meta: 1.030.760 t cartão",
+      "Situação do desvio, Disponibilidade cartão",
+      "Disponibilidade, 98,55% cartão",
+      "Contexto de disponibilidade, Disponibilidade física cartão",
+      "Situação do desvio, Custo unitário cartão",
+      "Custo unitário, R$ 44,05 cartão",
+      "Unidade de custo, Por tonelada produzida cartão",
+      "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+      "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+      "Situação do desvio, Desempenho por equipamento cartão",
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ],
+    "rowSelected": [
+      "Situação do desvio, FLEET cartão",
+      "Situação do desvio, A N A L Y T I C S cartão",
+      "Situação do desvio, VISÕES ANALÍTICAS cartão",
+      "Situação do desvio, CASE DE PORTFÓLIO cartão",
+      "Situação do desvio, Ativos e produção cartão",
+      "Situação do desvio, Visão Executiva cartão",
+      "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+      "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+      "Situação do desvio, 01 / RESULTADO E META cartão",
+      "Filtros ativos, Sem filtros ativos cartão",
+      "Situação do desvio, Aderência à meta cartão",
+      "Situação do desvio, ◎ cartão",
+      "Aderência à meta, 94,88% cartão",
+      "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+      "Referência e desvio em pontos percentuais, -5,12 p.p. · Abaixo cartão",
+      "Situação do desvio, Desvio da meta cartão",
+      "Desvio da meta, -5.678,2 t cartão",
+      "Situação do desvio, Déficit frente à meta cartão",
+      "Situação do desvio, Produção realizada cartão",
+      "Produção realizada, 105,3 mil t cartão",
+      "Meta planejada, Meta: 110.960 t cartão",
+      "Situação do desvio, Disponibilidade cartão",
+      "Disponibilidade, 99,11% cartão",
+      "Contexto de disponibilidade, Disponibilidade física cartão",
+      "Situação do desvio, Custo unitário cartão",
+      "Custo unitário, R$ 46,38 cartão",
+      "Unidade de custo, Por tonelada produzida cartão",
+      "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+      "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+      "Situação do desvio, Desempenho por equipamento cartão",
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ],
+    "restored": [
+      "Situação do desvio, FLEET cartão",
+      "Situação do desvio, A N A L Y T I C S cartão",
+      "Situação do desvio, VISÕES ANALÍTICAS cartão",
+      "Situação do desvio, CASE DE PORTFÓLIO cartão",
+      "Situação do desvio, Ativos e produção cartão",
+      "Situação do desvio, Visão Executiva cartão",
+      "Situação do desvio, BASE SINTÉTICA | 2025–2026 cartão",
+      "Situação do desvio, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+      "Situação do desvio, 01 / RESULTADO E META cartão",
+      "Filtros ativos, Sem filtros ativos cartão",
+      "Situação do desvio, Aderência à meta cartão",
+      "Situação do desvio, ◎ cartão",
+      "Aderência à meta, 98,00% cartão",
+      "Referência e desvio em pontos percentuais, Meta: 100% cartão",
+      "Referência e desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+      "Situação do desvio, Desvio da meta cartão",
+      "Desvio da meta, -20.581,8 t cartão",
+      "Situação do desvio, Déficit frente à meta cartão",
+      "Situação do desvio, Produção realizada cartão",
+      "Produção realizada, 1,01 mi t cartão",
+      "Meta planejada, Meta: 1.030.760 t cartão",
+      "Situação do desvio, Disponibilidade cartão",
+      "Disponibilidade, 98,55% cartão",
+      "Contexto de disponibilidade, Disponibilidade física cartão",
+      "Situação do desvio, Custo unitário cartão",
+      "Custo unitário, R$ 44,05 cartão",
+      "Unidade de custo, Por tonelada produzida cartão",
+      "Situação do desvio, 02 / EVOLUÇÃO E DESVIOS cartão",
+      "Situação do desvio, 03 / DETALHE POR EQUIPAMENTO cartão",
+      "Situação do desvio, Desempenho por equipamento cartão",
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ]
+  },
+  "final": {
+    "filters": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Todos "
+      },
+      {
+        "name": "Área",
+        "value": "Todos "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ],
+    "page": [
+      "Otimizado para dispositivos móveis Visão Executiva"
+    ],
+    "navigationKeyboard": [
+      "Otimizado para dispositivos móveis Performance da Frota"
+    ]
+  },
+  "reviewPid": 28156,
+  "leftOpen": true,
+  "saved": true,
+  "snapshotSha256": "cc1ece77f13a1f3eef05a93c9c1fb6b630c352c8b40f7777aa285edacc6f0cc8",
+  "limitations": [
+    "Source already had seven groups; only review hierarchy restored. Group root z/tabOrder derived from flattened live children.",
+    "Temporary position change via PBIR reload reverted; UIA did not confirm moved coordinates. No physical drag or post-save reopen.",
+    "First navigation Ctrl+click not confirmed; second Ctrl+Enter confirmed Performance. Table row selection confirmed KPI change and return.",
+    "Six native query definitions add active:true; bindings and sort identical after normalization. Other live formatting differences not reconciled. No fresh DAX regression."
+  ]
+}
