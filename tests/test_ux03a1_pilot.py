@@ -181,3 +181,12 @@ class FleetExecutiveUXContract(unittest.TestCase):
         self.assertEqual(table["position"]["x"],16)
         self.assertLessEqual(table["position"]["y"]+table["position"]["height"],270)
         self.assertEqual(sum(float(val(a["properties"]["value"])[:-1]) for a in table["visual"]["objects"]["columnWidth"]),1148)
+
+    def test_semantic_footer(self):
+        v=load(PILOT/"visuals/b2050100000000000006/visual.json")
+        self.assertEqual(v["visual"]["query"]["queryState"]["Data"]["projections"][0]["queryRef"],"_UX_Design.LBL Nota Metodologica")
+        c=v["visual"]["visualContainerObjects"]
+        self.assertEqual(val(c["background"][0]["properties"]["show"]),"true")
+        self.assertEqual(val(c["border"][0]["properties"]["radius"]),"8D")
+        self.assertEqual(val(v["visual"]["objects"]["value"][0]["properties"]["fontSize"]),"11D")
+        self.assertEqual(v["position"]["y"]+v["position"]["height"],1028)
