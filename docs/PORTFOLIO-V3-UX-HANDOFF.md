@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2I-B tabela componentizada; R2I-C escopo a confirmar; reconciliação de grupos pendente | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2I-C rodapé semântico refinado; reconciliação de grupos pendente | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -184,3 +184,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2I-B — componente de dados
 
 [PR #28](https://github.com/Peruzini/bi-analytics-portfolio/pull/28), commit `f6fb7c6`, branch `portfolio/v3-ux-03a1-r2ib-table-component`. Grupo nativo com fundo arredondado, cartão DAX LBL Tabela Desempenho e tabela transparente. 1200×270, margem 16, título 14 pt, cabeçalho 12 pt, corpo 11 pt; oito ativos e total visíveis. Seleção Caminhão 01 confirmou KPIs 94,88%, 105,3 mil t, R$46,38/t. Tipo Caminhão: quatro linhas. Contexto geral restaurado e salvo, grupo e três filhos persistidos. 21/21 testes, 128 medidas, 152 regras e sete campos preservados. Sem reteste vazio/ordenação ou reabertura. Divergência preexistente: fonte tem sete grupos, cópia de revisão só registra o novo grupo da tabela; seis anteriores ausentes antes desta intervenção. Reconciliar com backup e revisão antes do aceite final; não substituir arquivos indiscriminadamente. PID 28156 aberto. Próximo: R2I-C — confirmar terceiro bloco (rodapé provisório), depois reconciliação de grupos e acabamento R2J. Sem merge/deploy.
+
+## Atualização R2I-C — rodapé semântico
+
+[PR #29](https://github.com/Peruzini/bi-analytics-portfolio/pull/29), commit `45e57a5`, branch `portfolio/v3-ux-03a1-r2ic-footer`. Cartão existente vinculado a `_UX_Design[LBL Nota Metodologica]` refinado com superfície única #E5EFF1, texto #334155, 11 pt, raio 8, margem horizontal configurada 16. Geometria 1200×32 e texto original preservados; label acessível corrigido e confirmado via UIA. 22/22 testes, 128 medidas, 152 regras preservadas. Salvamento confirmado com quatro filtros Todos; PID 28156 aberto. Margem renderizada aparenta ser menor que configurada; captura antecede correção de label invisível. Sem regressão DAX nova ou reabertura. Próximo: **R2I-D — reconciliação segura dos seis agrupamentos antigos entre fonte e cópia de revisão**, com backup, comparação de coordenadas, preservação dos IDs, verificação de interações e salvamento. Sem merge/deploy.
