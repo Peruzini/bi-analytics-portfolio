@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2I-C rodapé semântico refinado; reconciliação de grupos pendente | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2I-D sete grupos reconciliados, selecionáveis e salvos; arraste/reabertura pendentes | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -188,3 +188,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2I-C — rodapé semântico
 
 [PR #29](https://github.com/Peruzini/bi-analytics-portfolio/pull/29), commit `45e57a5`, branch `portfolio/v3-ux-03a1-r2ic-footer`. Cartão existente vinculado a `_UX_Design[LBL Nota Metodologica]` refinado com superfície única #E5EFF1, texto #334155, 11 pt, raio 8, margem horizontal configurada 16. Geometria 1200×32 e texto original preservados; label acessível corrigido e confirmado via UIA. 22/22 testes, 128 medidas, 152 regras preservadas. Salvamento confirmado com quatro filtros Todos; PID 28156 aberto. Margem renderizada aparenta ser menor que configurada; captura antecede correção de label invisível. Sem regressão DAX nova ou reabertura. Próximo: **R2I-D — reconciliação segura dos seis agrupamentos antigos entre fonte e cópia de revisão**, com backup, comparação de coordenadas, preservação dos IDs, verificação de interações e salvamento. Sem merge/deploy.
+
+## Atualização R2I-D — reconciliação dos grupos nativos
+
+[PR #30](https://github.com/Peruzini/bi-analytics-portfolio/pull/30), commit `3fcddbc`, branch `portfolio/v3-ux-03a1-r2id-groups`. Fonte já tinha sete grupos; revisão tinha apenas a tabela. Backup local `ux-r2id-backup-review`, seis grupos e 30 vínculos restaurados sem alterar campos ou estilos dos filhos; sete grupos/33 filhos e geometria relativa conferidos após salvar. Seleção individual e expansão 7/7 no painel; tabela por clique físico. Tabela atualiza KPIs; Performance via Ctrl+Enter após Ctrl+clique não confirmado. Contexto geral salvo, PID 28156 aberto. 23/23 testes, 128 medidas, 152 regras; seis consultas com active:true nativo normalizado. Z/tabOrder dos grupos derivados das camadas da revisão; outras diferenças de formatação não reconciliadas. Deslocamento temporário por PBIR revertido, UIA não confirmou movimento; arraste real e reabertura pendentes. Próximo: **R2I-D1 — homologar movimento reversível e persistência após reabertura, com autorização para fechar/reabrir**, antes do acabamento R2J. Sem merge/deploy.
