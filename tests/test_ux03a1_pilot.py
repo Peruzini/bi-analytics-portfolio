@@ -190,3 +190,23 @@ class FleetExecutiveUXContract(unittest.TestCase):
         self.assertEqual(val(c["border"][0]["properties"]["radius"]),"8D")
         self.assertEqual(val(v["visual"]["objects"]["value"][0]["properties"]["fontSize"]),"11D")
         self.assertEqual(v["position"]["y"]+v["position"]["height"],1028)
+
+    def test_all_native_component_groups(self):
+        visuals=[load(f) for f in PILOT.glob("visuals/*/visual.json")]
+        groups={v["name"]:v for v in visuals if "visualGroup" in v}
+        self.assertEqual(len(groups),7)
+        expected={"a103d100000000000000":7,"a103d300000000000010":4,"a103d300000000000020":4,"a103d300000000000030":4,"a103d300000000000040":4,"a103f000000000000000":7,"a103eb00000000000000":3}
+        self.assertEqual(set(groups),set(expected))
+        for gid,n in expected.items():
+            g=groups[gid]
+            self.assertEqual(g["visualGroup"]["groupMode"],"ScaleMode")
+            children=[v for v in visuals if v.get("parentGroupName")==gid]
+            self.assertEqual(len(children),n)
+            for v in children:
+                a=v["position"];b=g["position"]
+                self.assertGreaterEqual(a["x"],0);self.assertGreaterEqual(a["y"],0)
+                self.assertLessEqual(a["x"]+a["width"],b["width"])
+                self.assertLessEqual(a["y"]+a["height"],b["height"])
+        self.assertEqual(sum("parentGroupName" in v for v in visuals),33)
+        self.assertTrue(all(v["parentGroupName"] in groups for v in visuals if "parentGroupName" in v))
+        self.assertTrue(all(not v.get("parentGroupName") for v in visuals if v.get("visual",{}).get("visualType")=="actionButton"))
