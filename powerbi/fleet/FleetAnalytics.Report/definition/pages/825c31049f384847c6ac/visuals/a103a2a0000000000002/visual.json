@@ -108,7 +108,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Referência e desvio em pontos percentuais'"
+                  "Value": "'Desvio em pontos percentuais'"
                 }
               }
             },

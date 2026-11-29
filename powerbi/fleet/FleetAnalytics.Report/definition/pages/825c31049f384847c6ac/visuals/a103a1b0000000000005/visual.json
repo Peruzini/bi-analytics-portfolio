@@ -103,7 +103,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Situação do desvio'"
+                  "Value": "'Escopo do case'"
                 }
               }
             },

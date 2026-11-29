@@ -1,0 +1,115 @@
+{
+  "status": "Premium desktop finish implemented and native save verified; user acceptance pending",
+  "base": "7af960b",
+  "changedVisuals": [
+    "8f9e4799e28920ec4893",
+    "a103a1b0000000000001",
+    "a103a1b0000000000002",
+    "a103a1b0000000000003",
+    "a103a1b0000000000004",
+    "a103a1b0000000000005",
+    "a103a1b0000000000006",
+    "a103a1b0000000000007",
+    "a103a1b0000000000008",
+    "a103a2a0000000000002",
+    "a103d100000000000001",
+    "a103d100000000000002",
+    "a103d200000000000002",
+    "a103d300000000000012",
+    "a103d300000000000022",
+    "a103d300000000000032",
+    "a103d300000000000042",
+    "a103eb00000000000002",
+    "a103f000000000000001",
+    "b2050100000000000005",
+    "f1e7a9d8c0b24a739001",
+    "f1e7a9d8c0b24a739002"
+  ],
+  "changedVisualCount": 22,
+  "groups": 7,
+  "children": 33,
+  "positionsVerified": 59,
+  "measuresPreserved": 128,
+  "rulesPreserved": 152,
+  "tests": 23,
+  "nativeUI": {
+    "rows": [
+      "Seleção de Linha  ",
+      "Seleção de Linha",
+      "Selecionar Linha",
+      "Seleção de Linha Equipamento Realizado (t) Meta (t) Desvio (t) Aderência Disponibilidade Custo/t",
+      "Selecionar Linha Caminhão 01 105.281,8 110.960,0 -5.678,2 Formatação Condicional Adicional 94,9% barra de dados 86% 99,1% R$ 46,38",
+      "Selecionar Linha Caminhão 02 111.086,8 116.070,0 -4.983,2 Formatação Condicional Adicional 95,7% barra de dados 87% 98,5% R$ 46,40",
+      "Selecionar Linha Caminhão 03 117.400,6 121.180,0 -3.779,4 Formatação Condicional Adicional 96,9% barra de dados 88% 98,7% R$ 44,94",
+      "Selecionar Linha Caminhão 04 123.095,0 126.290,0 -3.195,0 Formatação Condicional Adicional 97,5% barra de dados 89% 98,4% R$ 44,72",
+      "Selecionar Linha Escavadeira 01 128.784,6 131.400,0 -2.615,4 Formatação Condicional Adicional 98,0% barra de dados 89% 97,9% R$ 44,94",
+      "Selecionar Linha Escavadeira 02 135.318,2 136.510,0 -1.191,8 Formatação Condicional Adicional 99,1% barra de dados 90% 98,6% R$ 42,91",
+      "Selecionar Linha Carregadeira 01 141.982,0 141.620,0 362,0 Formatação Condicional Adicional 100,3% barra de dados 91% 98,8% R$ 41,64",
+      "Selecionar Linha Trator 01 147.229,2 146.730,0 499,2 Formatação Condicional Adicional 100,3% barra de dados 91% 98,4% R$ 41,91",
+      "Total geral 1.010.178,2 1.030.760,0 -20.581,8 98,0% 98,5% R$ 44,05",
+      "Total geral"
+    ],
+    "pid": 21388,
+    "cards": [
+      "Marca Fleet, FLEET cartão",
+      "Identidade Analytics, A N A L Y T I C S cartão",
+      "Menu de visões analíticas, VISÕES ANALÍTICAS cartão",
+      "Identificação do case, CASE DE PORTFÓLIO cartão",
+      "Escopo do case, Ativos e produção cartão",
+      "Visão Executiva, Visão Executiva cartão",
+      "BASE SINTÉTICA | 2025–2026, BASE SINTÉTICA | 2025–2026 cartão",
+      "Objetivo da visão executiva, Atingimos a meta? Identifique o desvio e os ativos que exigem ação. cartão",
+      "01 / RESULTADO E META, 01 / RESULTADO E META cartão",
+      "Filtros ativos, Sem filtros ativos cartão",
+      "Aderência à meta, Aderência à meta cartão",
+      "Ícone de meta, ◎ cartão",
+      "Aderência à meta, 98,00% cartão",
+      "Meta de referência, Meta: 100% cartão",
+      "Desvio em pontos percentuais, -2,00 p.p. · Abaixo cartão",
+      "Desvio da meta, Desvio da meta cartão",
+      "Desvio da meta, -20.581,8 t cartão",
+      "Situação do desvio, Déficit frente à meta cartão",
+      "Produção realizada, Produção realizada cartão",
+      "Produção realizada, 1,01 mi t cartão",
+      "Meta planejada, Meta: 1.030.760 t cartão",
+      "Disponibilidade, Disponibilidade cartão",
+      "Disponibilidade, 98,55% cartão",
+      "Contexto de disponibilidade, Disponibilidade física cartão",
+      "Custo unitário, Custo unitário cartão",
+      "Custo unitário, R$ 44,05 cartão",
+      "Unidade de custo, Por tonelada produzida cartão",
+      "02 / EVOLUÇÃO E DESVIOS, 02 / EVOLUÇÃO E DESVIOS cartão",
+      "03 / DETALHE POR EQUIPAMENTO, 03 / DETALHE POR EQUIPAMENTO cartão",
+      "Desempenho por equipamento, Desempenho por equipamento cartão",
+      "Nota metodológica, Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros. cartão"
+    ],
+    "filters": [
+      {
+        "name": "Período",
+        "value": "Todos "
+      },
+      {
+        "name": "Tipo",
+        "value": "Todos "
+      },
+      {
+        "name": "Área",
+        "value": "Todos "
+      },
+      {
+        "name": "Equipamento",
+        "value": "Todos "
+      }
+    ]
+  },
+  "reviewPid": 21388,
+  "leftOpen": true,
+  "saved": true,
+  "snapshotSha256": "c18c536b3e78ad75c3fd479d04c0568ae038f970edae6abd79270dacff1d13ec",
+  "limitations": [
+    "Two small KPI context fonts reverted to 10 and 9 pt after native render showed truncation at larger sizes.",
+    "Reset button review-only preexisting geometry aligned to source. No other position changes.",
+    "Screenshot rendering uses dot in hero percentage while native UIA reports comma; existing DAX unchanged.",
+    "No new DAX regression or exhaustive interaction tests, no post-final-save reopen. Six group movement tests from R2I-D1 remain inconclusive; mobile/accessibility full review pending."
+  ]
+}
