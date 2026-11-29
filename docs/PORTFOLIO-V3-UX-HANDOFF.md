@@ -1,6 +1,6 @@
 # PORTFOLIO V3 — Handoff e roadmap UX/UI
 
-Atualização: 28/11/2026 | Estado: UX-03A1-R2I-D1 reabertura aprovada; movimento nativo 1/7, seis inconclusivos | Documento de continuidade operacional
+Atualização: 28/11/2026 | Estado: UX-03A1-R2J acabamento desktop implementado e salvo; aceite R2J1 pendente | Documento de continuidade operacional
 
 ## 1. Objetivo e decisão de escopo
 
@@ -196,3 +196,7 @@ Ordem de continuidade: **R2H1** concluir homologação de navegação e sincroni
 ## Atualização R2I-D1 — movimento e reabertura
 
 [PR #31](https://github.com/Peruzini/bi-analytics-portfolio/pull/31), commit `7af960b`, branch `portfolio/v3-ux-03a1-r2id1-reopen`. Autorização inferida da solicitação de execução R2I-D1. KPI mestre movido nativamente de x=216 para 220, confirmado no arquivo salvo, filhos sem alterações geométricas. Restauração via backup/reload e salvamento; 59 posições originais verificadas. Seis grupos restantes com automação inconclusiva (painel de posição/foco), sem certificação de arraste. Fechamento normal PID 28156 e reabertura do mesmo PBIP PID 2040; sete grupos no painel Seleção, 33 vínculos preservados, quatro filtros Todos, contador zero, aderência 98%. 23/23 testes; 152 interações preservadas; sem novo DAX. Backup local `ux-r2id1-backup`. Power BI aberto. Próximo: **R2J — acabamento visual premium e revisão de aceite**, mantendo movimentação dos seis grupos como ressalva para teste manual dirigido antes do aceite definitivo; não repetir automação instável indiscriminadamente. Sem merge/deploy.
+
+## Atualização R2J — acabamento visual premium
+
+[PR #32](https://github.com/Peruzini/bi-analytics-portfolio/pull/32), commit `3a6165d`, branch `portfolio/v3-ux-03a1-r2j-premium-finish`. 22 visuais refinados: título 26 pt, subtítulo e seções 12 pt, títulos KPI 11 pt, contraste das seções, gráficos raio 10/padding 8, badge à direita, labels acessíveis específicos. Dois textos auxiliares permaneceram 10/9 pt após truncamento na renderização. Botão Limpar filtros na cópia de revisão realinhado às coordenadas da fonte. Renderização completa, oito ativos e total, quatro filtros Todos, KPIs gerais. Salvamento confirmado, 59 posições, sete grupos, 33 filhos, 152 regras e vínculos de consulta/ação verificados. 128 medidas intactas, 23/23 testes. Captura do hero usa ponto decimal enquanto UIA reporta vírgula; DAX preservado. Instância anterior estava encerrada; revisão reaberta em PID 21388 e deixada aberta. Sem nova regressão DAX, reteste exaustivo ou reabertura pós-salvamento. Seis movimentos de grupos inconclusivos continuam como ressalva. Próximo: **R2J1 — revisão e aceite do piloto pelo usuário**, com validação manual dirigida dos seis grupos, antes da expansão. Mobile/acessibilidade integral ainda pendentes. Sem merge/deploy.
