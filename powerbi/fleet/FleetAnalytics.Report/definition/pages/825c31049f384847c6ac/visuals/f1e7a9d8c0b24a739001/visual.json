@@ -41,7 +41,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "23D"
+                  "Value": "26D"
                 }
               }
             },
@@ -103,7 +103,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Situação do desvio'"
+                  "Value": "'Visão Executiva'"
                 }
               }
             },
