@@ -17,3 +17,9 @@ Simulador estático, executado exclusivamente na memória do navegador. Seis reg
 Evidências visuais: [desktop](demo-preview.png) e [mobile](demo-mobile.png).
 
 Validação Chromium: 1440, 768, 390 e 320 px; 20 combinações etapa/resolução, quatro exportações e quatro reinicializações; sem erros JavaScript, overflow da página ou requisições externas durante o teste.
+
+## EXP-01D — Case profissional
+
+[Case completo](CASE.md) e [captura da seção](case-preview.png). Contexto de negócio, solução, decisões de engenharia, aprendizado do piloto, resultados históricos e limites. Sem alegações de ganho financeiro ou de produtividade não medidos.
+
+Regressão Chromium: 1440, 768, 390 e 320 px; seção de case, navegação, arquitetura e demonstração aprovadas sem overflow ou erros JavaScript.
