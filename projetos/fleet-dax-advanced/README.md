@@ -4,6 +4,36 @@ Estudo demonstrativo de Business Intelligence aplicado à gestão de uma frota d
 
 > **Dados 100% sintéticos.** O projeto não contém dados, indicadores ou resultados de empresas reais.
 
+## Galeria — versão Power BI Desktop
+
+Quatro páginas com identidade visual integrada e navegação lateral. As imagens abaixo são capturas do relatório nativo, recortadas apenas para remover a interface do editor. Os dados são sintéticos e os resultados exibidos correspondem ao cenário demonstrativo sem filtros.
+
+### 01 — Visão Executiva
+
+Produção realizada versus meta, desvio por equipamento, disponibilidade e custo unitário. A visão combina KPIs, evolução mensal e detalhamento operacional para orientar a tomada de decisão.
+
+[![Visão Executiva](results/gallery/01-executiva.png)](results/gallery/01-executiva.png)
+
+### 02 — Performance da Frota
+
+Utilização, produtividade, consumo específico e horas operadas. O cruzamento de produtividade e custo por tonelada evidencia diferenças de eficiência entre os ativos.
+
+[![Performance da Frota](results/gallery/02-performance.png)](results/gallery/02-performance.png)
+
+### 03 — Manutenção & Pareto
+
+MTBF, MTTR, falhas corretivas e horas de manutenção. O Pareto de perdas e a referência de 80% apoiam a priorização de intervenções; não representam uma meta operacional.
+
+[![Manutenção e Pareto](results/gallery/03-manutencao.png)](results/gallery/03-manutencao.png)
+
+### 04 — Criticidade & Priorização
+
+Composição ponderada do índice relativo, dispersão de indisponibilidade versus custo e ranking dos equipamentos. A classificação é uma ferramenta demonstrativa de priorização, não uma medida absoluta de risco.
+
+[![Criticidade e Priorização](results/gallery/04-criticidade.png)](results/gallery/04-criticidade.png)
+
+**Diferenciais:** modelo dimensional, geração autossuficiente em Power Query/M, 68 medidas na tabela analítica e 60 medidas de apresentação e UX, filtros sincronizados, navegação entre páginas, análise temporal, Pareto e ranking multicritério.
+
 ## Entrega Power BI
 
 O projeto possui uma versão editável em **Power BI Project (PBIP)**:
@@ -34,7 +64,7 @@ O modelo é autossuficiente: a massa demonstrativa de 2025–2026 é gerada no p
 3. **Manutenção & Pareto** — falhas, horas de manutenção, custo e participação nas perdas;
 4. **Criticidade** — índice composto, ranking e classe de criticidade.
 
-A versão PBIP contém um núcleo de **35 medidas DAX incorporadas ao modelo semântico**. O catálogo técnico em [`dax/medidas-avancadas.dax`](dax/medidas-avancadas.dax) ultrapassa 50 medidas e inclui variações e exemplos adicionais para estudo e evolução do relatório.
+A versão PBIP contém **128 medidas DAX no modelo semântico** (68 medidas na tabela analítica e 60 medidas auxiliares de UX/apresentação), incluindo o núcleo original de 35 medidas. O catálogo técnico em [`dax/medidas-avancadas.dax`](dax/medidas-avancadas.dax) ultrapassa 50 medidas e inclui variações e exemplos adicionais para estudo e evolução do relatório.
 
 ## Escopo das duas implementações
 

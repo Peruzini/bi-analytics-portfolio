@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b303b314bd5605770b9b",
+  "position": {
+    "x": 1125,
+    "y": 196,
+    "width": 291,
+    "height": 126,
+    "z": 15000,
+    "tabOrder": 19000
+  },
+  "visualGroup": {
+    "displayName": "KPI | Custo por tonelada",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

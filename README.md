@@ -15,13 +15,19 @@ Estudos demonstrativos sobre indicadores, qualidade de dados, modelagem e análi
 
 | Estudo | Perguntas de negócio | Entrega |
 | --- | --- | --- |
-| [Fleet Analytics — Power BI + DAX Avançado](projetos/fleet-dax-advanced/README.md) | Quais equipamentos concentram perdas? Como produção, disponibilidade, falhas e custo determinam a criticidade da frota? | [FleetAnalytics.pbip](powerbi/fleet/FleetAnalytics.pbip): 4 páginas, modelo estrela, Power Query autossuficiente, 35 medidas DAX incorporadas e catálogo técnico com 50+ medidas. |
+| [Fleet Analytics — Power BI + DAX Avançado](projetos/fleet-dax-advanced/README.md) | Quais equipamentos concentram perdas? Como produção, disponibilidade, falhas e custo determinam a criticidade da frota? | [FleetAnalytics.pbip](powerbi/fleet/FleetAnalytics.pbip): 4 páginas, modelo estrela, Power Query autossuficiente, 68 medidas analíticas e 60 auxiliares de UX, além do catálogo técnico. |
 | [Análise comercial](projetos/analise-comercial/README.md) | Como evoluem receita e margem? Quais lojas e categorias concentram os resultados? | [Comercial.pbip](powerbi/comercial/Comercial.pbip): 3 páginas, 5 tabelas e 11 medidas DAX. |
 | [Indicadores de projetos](projetos/indicadores-projetos/README.md) | Qual é o backlog? Quantas demandas estão atrasadas? Como variam os prazos entre equipes? | [Projetos.pbip](powerbi/projetos/Projetos.pbip): 3 páginas, 3 tabelas e 15 medidas DAX. |
 | [Marketing Analytics](projetos/marketing-analytics/README.md) | Quais canais combinam aquisição e eficiência de mídia? | Pipeline Python, SQL, dados sintéticos, medidas DAX e resultados esperados; PBIP ainda não versionado. |
 | [EquipAnalytics — Big Data](projetos/big-data-equipamentos/README.md) | Como investigar consumo elevado e qualidade de dados de equipamentos? | PySpark, Parquet, Spark SQL, testes e processamento de eventos sintéticos. |
 
 ## Destaque: Fleet Analytics
+
+[![Fleet Analytics — Visão Executiva](projetos/fleet-dax-advanced/results/gallery/01-executiva.png)](projetos/fleet-dax-advanced/README.md#galeria--versão-power-bi-desktop)
+
+**[Ver os quatro dashboards e a documentação do case](projetos/fleet-dax-advanced/README.md)** · [Projeto Power BI editável](powerbi/fleet/FleetAnalytics.pbip)
+
+
 
 O Fleet Analytics aprofunda a parte técnica do portfólio em Power BI e DAX. O modelo contém dimensões compartilhadas e múltiplas tabelas fato para operação, manutenção, abastecimento e metas.
 
@@ -52,7 +58,7 @@ O Fleet Analytics não exige executar Python para carregar seu cenário padrão,
 
 ## Estado de validação
 
-Os projetos editáveis possuem estrutura PBIP/PBIR, modelos semânticos, consultas e medidas versionadas em texto. A validação completa de abertura, atualização, cálculo DAX e aparência ainda deve ser concluída no Power BI Desktop. Não há `.pbix` versionado nesta entrega. O Marketing Analytics possui dados, SQL e medidas DAX, mas não possui PBIP versionado. O registro de execução do EquipAnalytics está em [results/ci-100k.json](projetos/big-data-equipamentos/results/ci-100k.json) e se refere ao commit identificado nesse arquivo.
+Os projetos editáveis possuem estrutura PBIP/PBIR, modelos semânticos, consultas e medidas versionadas em texto. O Fleet Analytics foi aberto e renderizado no Power BI Desktop, com as quatro páginas visualmente aprovadas e capturas nativas versionadas. Os demais estudos mantêm seu próprio estado de validação; esta entrega não equivale a uma homologação funcional exaustiva. Não há `.pbix` versionado nesta entrega. O Marketing Analytics possui dados, SQL e medidas DAX, mas não possui PBIP versionado. O registro de execução do EquipAnalytics está em [results/ci-100k.json](projetos/big-data-equipamentos/results/ci-100k.json) e se refere ao commit identificado nesse arquivo.
 
 ## Organização
 

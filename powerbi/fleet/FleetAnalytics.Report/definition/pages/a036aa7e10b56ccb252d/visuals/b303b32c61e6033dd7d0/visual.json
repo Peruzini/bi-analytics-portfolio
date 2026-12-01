@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "b303b32c61e6033dd7d0",
+  "position": {
+    "x": 822,
+    "y": 196,
+    "width": 291,
+    "height": 126,
+    "z": 14000,
+    "tabOrder": 18000
+  },
+  "visualGroup": {
+    "displayName": "KPI | Alta ou crítica",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
