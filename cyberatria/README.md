@@ -23,3 +23,9 @@ Validação Chromium: 1440, 768, 390 e 320 px; 20 combinações etapa/resoluçã
 [Case completo](CASE.md) e [captura da seção](case-preview.png). Contexto de negócio, solução, decisões de engenharia, aprendizado do piloto, resultados históricos e limites. Sem alegações de ganho financeiro ou de produtividade não medidos.
 
 Regressão Chromium: 1440, 768, 390 e 320 px; seção de case, navegação, arquitetura e demonstração aprovadas sem overflow ou erros JavaScript.
+
+## EXP-01E — Integração à vitrine
+
+A página inicial preserva os seis cases analíticos, os vinte dashboards e seus filtros. Cyber Átria inaugura a seção independente Software Engineering & Automation. A prévia é recortada da captura real da demonstração sintética.
+
+Regressão Chromium em 1440, 768, 390 e 320 px: seis cards analíticos, filtros, seção de software, imagem e navegação ao case aprovados. [Captura da integração](../assets/showcase/software-section.png).
