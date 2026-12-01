@@ -1,0 +1,12 @@
+﻿# Radar B3 — Vitrine de engenharia de dados
+
+Case público estático, separado do repositório financeiro privado. Arquitetura com duas fontes, seis módulos interativos, controles transversais e quatro decisões de resiliência. Não consulta fontes de mercado, não executa ordens e não expõe estratégias ou dados financeiros.
+
+Baseline auditado: e046d17 (01/12/2026). Métricas documentadas: universo de 202 ativos, 12.120 registros OHLCV no replay controlado com armazenamento simulado, 53/53 regressões COTAHIST-04C e 20/20 testes históricos do monitor/atualizador. A segunda fonte está integrada em código; homologação recorrente integral não confirmada.
+
+[Site](https://peruzini.github.io/bi-analytics-portfolio/radar/)
+
+[Captura desktop](preview.png)
+
+
+Validação Chromium: 1440, 768, 390 e 320 px; seis módulos em cada resolução (24 combinações), duas fontes, quatro decisões de resiliência, sem erros JavaScript, overflow ou requisições externas. [Captura mobile](mobile.png).
