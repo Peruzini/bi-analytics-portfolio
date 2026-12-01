@@ -1,0 +1,2 @@
+﻿# UX-03B1 — Performance da Frota
+Base: R2J (3a6165d). Replicated the approved Fleet design: active sidebar, shared filter styling, four grouped KPI cards, rounded analytical surfaces, operational table. Original analytical queries and DAX preserved. Desktop native render loaded. User visually approved on 2026-12-01; differing page heights accepted. Existing mobile layout not redesigned. Some chart/table content may require scrolling at fit-to-page zoom.
