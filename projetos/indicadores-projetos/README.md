@@ -4,7 +4,20 @@ Estudo demonstrativo com dados totalmente sintéticos para acompanhar um conjunt
 
 Python e SQL produzem os dados tratados e os resultados. O projeto [Projetos.pbip](../../powerbi/projetos/Projetos.pbip) inclui modelo, quinze medidas e três páginas editáveis. Sua estrutura foi validada; a execução e a aparência ainda precisam ser conferidas no Desktop. A imagem abaixo é uma visualização estática gerada pelo Python. O `.pbix` ainda não foi exportado.
 
-![Demandas abertas em atraso por equipe em dados sintéticos](resultados/visao-geral.svg)
+## Vitrine HTML — Project Intelligence
+
+[![Carteira de demandas — captura HTML](../../labs/projetos/gallery/carteira.png)](../../labs/projetos/README.md)
+
+[**Ver os três dashboards e a galeria**](../../labs/projetos/README.md) · [Código HTML](../../labs/projetos/index.html)
+
+Vitrine independente do Power BI, com indicadores da fotografia fixa de 31/12/2025 e filtros contextuais.
+
+<details>
+<summary>Gráfico estático original</summary>
+
+![Demandas abertas em atraso por equipe](resultados/visao-geral.svg)
+
+</details>
 
 ## Resultados da execução de demonstração
 

@@ -117,3 +117,9 @@ Os estudos são materiais de demonstração. Bases reais exigem revisão de regr
 [![Retail Intelligence — vitrine HTML](labs/comercial/gallery/executiva.png)](labs/comercial/README.md)
 
 [**Explorar os três dashboards HTML**](labs/comercial/README.md) · [Case técnico](projetos/analise-comercial/README.md).
+
+## Indicadores de Projetos — Project Intelligence
+
+[![Project Intelligence — vitrine HTML](labs/projetos/gallery/carteira.png)](labs/projetos/README.md)
+
+[**Explorar os três dashboards HTML**](labs/projetos/README.md) · [Case técnico](projetos/indicadores-projetos/README.md).
