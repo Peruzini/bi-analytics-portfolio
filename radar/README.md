@@ -10,3 +10,11 @@ Baseline auditado: e046d17 (01/12/2026). Métricas documentadas: universo de 202
 
 
 Validação Chromium: 1440, 768, 390 e 320 px; seis módulos em cada resolução (24 combinações), duas fontes, quatro decisões de resiliência, sem erros JavaScript, overflow ou requisições externas. [Captura mobile](mobile.png).
+
+## EXP-02C — Laboratório de resiliência
+
+Simulação independente no navegador, com 202 registros OHLCV fictícios gerados em memória. Três cenários: normal (202 A), contingência (64 A + 138 B, checkpoint preservado) e bloqueio (201 válidos, 1 inconsistente, publicação bloqueada). O prefixo original é comparado por conteúdo, sem reaproveitar dados reais. A publicação anterior é representada simbolicamente, sem armazenamento operacional. Exportação JSON com 202 registros, estados e eventos; zero chamadas de mercado e zero ordens.
+
+Validação Chromium: 1440, 768, 390, 320 px; 60 combinações etapa/cenário/resolução; 12 exportações e reinicializações; regressão da arquitetura; zero erros JS, overflow de página e requisições externas nos testes.
+
+Capturas: [contingência](demo-fallback.png), [bloqueio](demo-blocked.png), [mobile](demo-mobile.png).
