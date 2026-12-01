@@ -5,13 +5,13 @@
 | :---: | :---: | :---: | :---: |
 | **6** | **20** | **4** | **16** |
 
-**[Explorar a galeria completa dos 20 dashboards](docs/GALERIA-DASHBOARDS.md)** · [Perfil profissional](https://github.com/Peruzini)
+**[Acessar o portfólio online ↗](https://peruzini.github.io/bi-analytics-portfolio/)** · [Galeria das 20 capturas](docs/GALERIA-DASHBOARDS.md) · [Perfil profissional](https://github.com/Peruzini)
 
 ## Página inicial interativa
 
-[![Prévia real da landing page do portfólio](assets/landing-preview.png)](assets/landing-preview.png)
+[![Prévia real da landing page do portfólio](assets/landing-preview.png)](https://peruzini.github.io/bi-analytics-portfolio/)
 
-[**Ver código da página inicial HTML**](index.html). Para abrir localmente, execute o servidor HTTP indicado abaixo na raiz e acesse a página inicial. A hospedagem GitHub Pages será ativada em etapa separada. Quatro aplicações HTML locais são acessíveis pela vitrine; E-commerce e Fleet direcionam às galerias de seus repositórios.
+[**Abrir site interativo**](https://peruzini.github.io/bi-analytics-portfolio/) · [Código da página inicial](index.html). GitHub Pages ativo com HTTPS; 16 dashboards HTML interativos e quatro capturas nativas do Fleet em um visualizador dedicado.
 
 ## Vitrine de projetos
 
@@ -36,7 +36,7 @@
 
 Na raiz do repositório, execute `python -m http.server 8081 --bind 127.0.0.1` e abra a pasta correspondente em `http://127.0.0.1:8081/`: `labs/equipanalytics/`, `labs/comercial/`, `labs/projetos/` ou `labs/marketing/`. O E-commerce está em [repositório próprio](https://github.com/Peruzini/analytics-engineering-snowflake-dbt); siga as instruções da [vitrine HTML](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/labs/ecommerce-analytics/README.md).
 
-As aplicações HTML não foram implantadas em hospedagem pública. Os PBIPs editáveis e os dados originais permanecem preservados.
+As aplicações estão disponíveis online: [EquipAnalytics](https://peruzini.github.io/bi-analytics-portfolio/labs/equipanalytics/), [Comercial](https://peruzini.github.io/bi-analytics-portfolio/labs/comercial/), [Projetos](https://peruzini.github.io/bi-analytics-portfolio/labs/projetos/), [Marketing](https://peruzini.github.io/bi-analytics-portfolio/labs/marketing/) e [E-commerce](https://peruzini.github.io/analytics-engineering-snowflake-dbt/labs/ecommerce-analytics/). [Galeria Fleet](https://peruzini.github.io/bi-analytics-portfolio/fleet/): capturas estáticas com ampliação. Os PBIPs editáveis e os dados originais permanecem preservados.
 
 ---
 
