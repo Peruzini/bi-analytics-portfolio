@@ -123,3 +123,9 @@ Os estudos são materiais de demonstração. Bases reais exigem revisão de regr
 [![Project Intelligence — vitrine HTML](labs/projetos/gallery/carteira.png)](labs/projetos/README.md)
 
 [**Explorar os três dashboards HTML**](labs/projetos/README.md) · [Case técnico](projetos/indicadores-projetos/README.md).
+
+## Marketing Analytics — Marketing Intelligence
+
+[![Marketing Intelligence — vitrine HTML](labs/marketing/gallery/executiva.png)](labs/marketing/README.md)
+
+[**Explorar os três dashboards HTML**](labs/marketing/README.md) · [Case técnico](projetos/marketing-analytics/README.md).

@@ -11,6 +11,14 @@ Estudo demonstrativo de Marketing Analytics com dados **100% sintéticos**, cria
 - Quais campanhas combinam escala e eficiência?
 - Como ROAS e custo de aquisição evoluem ao longo do ano?
 
+## Vitrine HTML — Marketing Intelligence
+
+[![Visão executiva — captura HTML](../../labs/marketing/gallery/executiva.png)](../../labs/marketing/README.md)
+
+[**Ver os três dashboards e a galeria**](../../labs/marketing/README.md) · [Código HTML](../../labs/marketing/index.html)
+
+Vitrine independente do Power BI, com dados versionados e filtros dinâmicos.
+
 ## Escopo
 
 Período: janeiro a dezembro de 2025.
