@@ -1,6 +1,38 @@
-# BI & Analytics Portfolio — Power BI, SQL e Qualidade de Dados | Rafael Peruzini
+# BI & Analytics Portfolio
+**Rafael Peruzini · Business Intelligence · Analytics Engineering · Data Engineering**
+6 cases complementares, 20 dashboards e código versionado, da qualidade dos dados à decisão. Todos os cenários são sintéticos e não representam resultados de empresas reais.
+| Cases | Dashboards | Power BI Desktop | HTML |
+| :---: | :---: | :---: | :---: |
+| **6** | **20** | **4** | **16** |
 
-Estudos demonstrativos sobre indicadores, qualidade de dados, modelagem e análise de negócio. Os exemplos usam dados sintéticos e não representam operações ou resultados de empresas reais.
+**[Explorar a galeria completa dos 20 dashboards](docs/GALERIA-DASHBOARDS.md)** · [Perfil profissional](https://github.com/Peruzini)
+
+## Vitrine de projetos
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/fleet-dax-advanced/README.md"><img src="assets/showcase/fleet.png" width="100%" alt="Prévia recortada — Fleet Analytics"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/projetos/fleet-dax-advanced/README.md">Fleet Analytics</a></strong><br>4 dashboards · Power BI Desktop<br>Operações, produção, manutenção e criticidade</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/labs/ecommerce-analytics/README.md"><img src="assets/showcase/ecommerce.png" width="100%" alt="Prévia recortada — E-commerce Analytics"></a><br><strong><a href="https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/labs/ecommerce-analytics/README.md">E-commerce Analytics</a></strong><br>4 dashboards · HTML<br>Receita, pedidos, clientes e atribuição</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/README.md"><img src="assets/showcase/equip.png" width="100%" alt="Prévia recortada — EquipAnalytics"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/equipanalytics/README.md">EquipAnalytics</a></strong><br>3 dashboards · HTML<br>Pipeline Spark, qualidade e eficiência operacional</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/comercial/README.md"><img src="assets/showcase/comercial.png" width="100%" alt="Prévia recortada — Análise Comercial"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/comercial/README.md">Análise Comercial</a></strong><br>3 dashboards · HTML<br>Receita, margem, lojas e categorias</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/projetos/README.md"><img src="assets/showcase/projetos.png" width="100%" alt="Prévia recortada — Indicadores de Projetos"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/projetos/README.md">Indicadores de Projetos</a></strong><br>3 dashboards · HTML<br>Carteira, backlog, prazos e entregas</td>
+<td width="50%" valign="top"><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/marketing/README.md"><img src="assets/showcase/marketing.png" width="100%" alt="Prévia recortada — Marketing Analytics"></a><br><strong><a href="https://github.com/Peruzini/bi-analytics-portfolio/blob/main/labs/marketing/README.md">Marketing Analytics</a></strong><br>3 dashboards · HTML<br>Aquisição, funil, CAC e ROAS</td>
+</tr>
+</table>
+
+*Prévias recortadas das capturas originais para padronizar a vitrine. A galeria contém os arquivos completos.*
+
+## Experimentar as aplicações HTML
+
+Na raiz do repositório, execute `python -m http.server 8081 --bind 127.0.0.1` e abra a pasta correspondente em `http://127.0.0.1:8081/`: `labs/equipanalytics/`, `labs/comercial/`, `labs/projetos/` ou `labs/marketing/`. O E-commerce está em [repositório próprio](https://github.com/Peruzini/analytics-engineering-snowflake-dbt); siga as instruções da [vitrine HTML](https://github.com/Peruzini/analytics-engineering-snowflake-dbt/blob/main/labs/ecommerce-analytics/README.md).
+
+As aplicações HTML não foram implantadas em hospedagem pública. Os PBIPs editáveis e os dados originais permanecem preservados.
+
+---
 
 ## Comece pela necessidade de negócio
 
@@ -22,12 +54,6 @@ Estudos demonstrativos sobre indicadores, qualidade de dados, modelagem e análi
 | [EquipAnalytics — Big Data](projetos/big-data-equipamentos/README.md) | Como investigar consumo elevado e qualidade de dados de equipamentos? | PySpark, Parquet, Spark SQL, testes e processamento de eventos sintéticos. |
 
 ## Destaque: Fleet Analytics
-
-[![Fleet Analytics — Visão Executiva](projetos/fleet-dax-advanced/results/gallery/01-executiva.png)](projetos/fleet-dax-advanced/README.md#galeria--versão-power-bi-desktop)
-
-**[Ver os quatro dashboards e a documentação do case](projetos/fleet-dax-advanced/README.md)** · [Projeto Power BI editável](powerbi/fleet/FleetAnalytics.pbip)
-
-
 
 O Fleet Analytics aprofunda a parte técnica do portfólio em Power BI e DAX. O modelo contém dimensões compartilhadas e múltiplas tabelas fato para operação, manutenção, abastecimento e metas.
 
@@ -104,28 +130,3 @@ O Fleet Analytics possui geração independente em `projetos/fleet-dax-advanced/
 - [Power Query M](https://learn.microsoft.com/en-us/powerquery-m/)
 
 Os estudos são materiais de demonstração. Bases reais exigem revisão de regras de negócio, acessos, privacidade e autorização para divulgação.
-
-
-## EquipAnalytics — vitrine interativa de Data Engineering
-
-[![EquipAnalytics — Data Quality Center](labs/equipanalytics/gallery/pipeline.png)](labs/equipanalytics/README.md)
-
-[**Explorar os três dashboards HTML**](labs/equipanalytics/README.md) · [Case técnico](projetos/big-data-equipamentos/README.md). Capturas reais do navegador, com evidência CI histórica e amostra operacional separadas.
-
-## Análise Comercial — Retail Intelligence
-
-[![Retail Intelligence — vitrine HTML](labs/comercial/gallery/executiva.png)](labs/comercial/README.md)
-
-[**Explorar os três dashboards HTML**](labs/comercial/README.md) · [Case técnico](projetos/analise-comercial/README.md).
-
-## Indicadores de Projetos — Project Intelligence
-
-[![Project Intelligence — vitrine HTML](labs/projetos/gallery/carteira.png)](labs/projetos/README.md)
-
-[**Explorar os três dashboards HTML**](labs/projetos/README.md) · [Case técnico](projetos/indicadores-projetos/README.md).
-
-## Marketing Analytics — Marketing Intelligence
-
-[![Marketing Intelligence — vitrine HTML](labs/marketing/gallery/executiva.png)](labs/marketing/README.md)
-
-[**Explorar os três dashboards HTML**](labs/marketing/README.md) · [Case técnico](projetos/marketing-analytics/README.md).
