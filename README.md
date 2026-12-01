@@ -7,6 +7,12 @@
 
 **[Explorar a galeria completa dos 20 dashboards](docs/GALERIA-DASHBOARDS.md)** · [Perfil profissional](https://github.com/Peruzini)
 
+## Página inicial interativa
+
+[![Prévia real da landing page do portfólio](assets/landing-preview.png)](assets/landing-preview.png)
+
+[**Ver código da página inicial HTML**](index.html). Para abrir localmente, execute o servidor HTTP indicado abaixo na raiz e acesse a página inicial. A hospedagem GitHub Pages será ativada em etapa separada. Quatro aplicações HTML locais são acessíveis pela vitrine; E-commerce e Fleet direcionam às galerias de seus repositórios.
+
 ## Vitrine de projetos
 
 <table>
