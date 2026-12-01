@@ -12,3 +12,9 @@ Baseline auditado: 6bf3294 (25/11/2026). Contagem na árvore: 24 arquivos page.t
 ## EXP-03B — Validação da vitrine
 
 Chromium: 1440, 768, 390 e 320 px; três perfis e seis módulos em cada resolução (36 combinações); seis cards de negócio; ausência de overflow, erros JavaScript e requisições externas. Capturas reais da vitrine estática, não da aplicação privada.
+
+## EXP-03C — Laboratório de produto
+
+Demonstração HTML/JS em memória com três perfis compartilhando estado. Organizador cria e publica evento fictício, define vagas e convida fotógrafo. Fotógrafo pode recusar ou aceitar o convite, preparar três prévias vetoriais fictícias e vincular galeria. Visitante consulta evento publicado, simula uma inscrição e calcula cotação de fotos. Exportação JSON e reinicialização. Sem autenticação real, upload, reserva válida, cobrança, comunicação ou acesso ao backend.
+
+Validação Chromium em 1440, 768, 390 e 320 px: quatro fluxos ponta a ponta aprovados, incluindo bloqueios de ordem, recusa/reenvio, aceite, vínculo, inscrição única, soma de cotação, exportação, reset e ausência de requisições externas. Capturas: [organizador](demo-organizer.png), [fotógrafo](demo-photographer.png), [visitante](demo-visitor.png), [mobile](demo-mobile.png).
