@@ -18,3 +18,9 @@ Simulação independente no navegador, com 202 registros OHLCV fictícios gerado
 Validação Chromium: 1440, 768, 390, 320 px; 60 combinações etapa/cenário/resolução; 12 exportações e reinicializações; regressão da arquitetura; zero erros JS, overflow de página e requisições externas nos testes.
 
 Capturas: [contingência](demo-fallback.png), [bloqueio](demo-blocked.png), [mobile](demo-mobile.png).
+
+## EXP-02D — Case profissional
+
+[Case completo](CASE.md) e [captura da seção](case-preview.png). Contexto de negócio, solução, decisões de arquitetura, aprendizado, evidências históricas documentadas e limites. Métricas da simulação são explicitamente separadas das evidências do Radar privado.
+
+Regressão Chromium: 1440, 768, 390 e 320 px; case, arquitetura, contingência e bloqueio aprovados sem overflow, erros JavaScript ou requisições externas.
