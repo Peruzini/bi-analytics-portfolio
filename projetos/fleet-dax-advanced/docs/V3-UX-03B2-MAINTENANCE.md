@@ -1,0 +1,2 @@
+﻿# UX-03B2 — Manutenção & Pareto
+Base: UX-03B1 (bdec0ae). Four grouped KPI cards, shared sidebar and filters, highlighted Pareto, intervention breakdown, monthly MTBF and MTTR, operational table. Original measures and analytical queries preserved. Native desktop render loaded; visual approval granted by user on 2026-12-01. Page-specific dimensions retained; table has internal scroll. Mobile layout not redesigned.
