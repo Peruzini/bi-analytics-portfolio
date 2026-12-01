@@ -104,3 +104,10 @@ O Fleet Analytics possui geração independente em `projetos/fleet-dax-advanced/
 - [Power Query M](https://learn.microsoft.com/en-us/powerquery-m/)
 
 Os estudos são materiais de demonstração. Bases reais exigem revisão de regras de negócio, acessos, privacidade e autorização para divulgação.
+
+
+## EquipAnalytics — vitrine interativa de Data Engineering
+
+[![EquipAnalytics — Data Quality Center](labs/equipanalytics/gallery/pipeline.png)](labs/equipanalytics/README.md)
+
+[**Explorar os três dashboards HTML**](labs/equipanalytics/README.md) · [Case técnico](projetos/big-data-equipamentos/README.md). Capturas reais do navegador, com evidência CI histórica e amostra operacional separadas.

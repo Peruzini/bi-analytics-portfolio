@@ -6,9 +6,22 @@ Como investigar consumo elevado de equipamentos sem transformar registros invál
 
 > **Dados 100% sintéticos.** O tema se aproxima de problemas industriais de abastecimento e indicadores; não reproduz sistemas, informações ou resultados da CSN, FGV ou clientes. Litros consumidos no intervalo não são litros abastecidos no tanque.
 
+## Vitrine interativa — Data Quality Center
+
+[![Pipeline e escala — captura HTML](../../labs/equipanalytics/gallery/pipeline.png)](../../labs/equipanalytics/README.md)
+
+[**Ver as três páginas e a galeria**](../../labs/equipanalytics/README.md) · [Código HTML](../../labs/equipanalytics/index.html)
+
+Pipeline e qualidade usam o registro histórico de CI; eficiência operacional usa exclusivamente os agregados versionados da amostra controlada. Não houve nova execução Spark ou Power BI.
+
+<details>
+<summary>Prévia original da amostra</summary>
+
 ![Prévia da amostra controlada](assets/preview.svg)
 
 *A imagem apresenta os resultados esperados dos 10 registros de exemplo. Não representa milhões de linhas processadas nem um dashboard executado no Power BI.*
+
+</details>
 
 **Validação executada:** [7 testes aprovados e 100.000 eventos sintéticos processados](docs/validacao.md#execução-confirmada) em Spark local no GitHub Actions. Foram obtidos 99.698 eventos válidos, 302 rejeições e 200 versões duplicadas.
 
