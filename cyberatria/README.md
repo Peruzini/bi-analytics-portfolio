@@ -9,3 +9,11 @@ Página pública estática de portfólio, independente do robô privado. Apresen
 Baseline documentado: MVP-12-D, commit e8520eb de 13/10/2026; CI offline 264 testes aprovados; piloto inicial histórico 6/6 concluídos, zero erros. Fila automática local implementada e testada offline; agendamento contínuo e integração automática CRM não confirmados. MVP-12-E permanece fora da main auditada.
 
 Validação da vitrine: Chromium desktop, tablet e celular (1440, 768, 390 e 320 px), seis módulos interativos em cada resolução, sem overflow ou erros JavaScript. Captura real desktop.
+
+## EXP-01C — Demonstração operacional
+
+Simulador estático, executado exclusivamente na memória do navegador. Seis registros fictícios, cinco etapas controladas pelo visitante, quatro elegíveis, dois retidos e quatro pendentes de revisão humana. Exportação JSON sintética e reinicialização. Nenhuma conexão com o robô, consulta externa ou persistência real.
+
+Evidências visuais: [desktop](demo-preview.png) e [mobile](demo-mobile.png).
+
+Validação Chromium: 1440, 768, 390 e 320 px; 20 combinações etapa/resolução, quatro exportações e quatro reinicializações; sem erros JavaScript, overflow da página ou requisições externas durante o teste.
