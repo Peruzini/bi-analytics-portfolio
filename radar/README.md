@@ -24,3 +24,9 @@ Capturas: [contingência](demo-fallback.png), [bloqueio](demo-blocked.png), [mob
 [Case completo](CASE.md) e [captura da seção](case-preview.png). Contexto de negócio, solução, decisões de arquitetura, aprendizado, evidências históricas documentadas e limites. Métricas da simulação são explicitamente separadas das evidências do Radar privado.
 
 Regressão Chromium: 1440, 768, 390 e 320 px; case, arquitetura, contingência e bloqueio aprovados sem overflow, erros JavaScript ou requisições externas.
+
+## EXP-02E — Integração ao portfólio
+
+Radar B3 integrado à seção Software Engineering & Automation, ao lado de Cyber Átria. Preservados seis cases analíticos, vinte dashboards e filtros. [Captura da seção](../assets/showcase/software-section.png).
+
+Regressão Chromium: 1440, 768, 390 e 320 px; contagem 6+2, filtros analíticos, imagens, navegação de ambos os cases e simulação Radar aprovadas.
