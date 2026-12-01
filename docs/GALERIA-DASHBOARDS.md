@@ -2,7 +2,7 @@
 
 **6 cases · 20 dashboards · 4 Power BI nativos · 16 HTML**
 
-Capturas reais dos relatórios e das aplicações HTML, com dados integralmente sintéticos. Clique em cada imagem para abrir o arquivo original. As aplicações HTML estão versionadas para execução local; não são sites públicos hospedados.
+Capturas reais dos relatórios e das aplicações HTML, com dados integralmente sintéticos. Clique em cada imagem para abrir o arquivo original. As aplicações HTML estão disponíveis no [portfólio online](https://peruzini.github.io/bi-analytics-portfolio/); o Fleet possui [visualizador de capturas nativas](https://peruzini.github.io/bi-analytics-portfolio/fleet/).
 
 [Voltar ao portfólio](../README.md) · [Perfil profissional](https://github.com/Peruzini)
 
