@@ -4,7 +4,20 @@ Estudo demonstrativo com dados totalmente sintéticos de 2025: oito lojas em tr�
 
 O tratamento em Python e as consultas SQL são executáveis. O projeto [Comercial.pbip](../../powerbi/comercial/Comercial.pbip) inclui modelo, medidas e três páginas editáveis. Sua estrutura foi validada; abertura, atualização e aparência ainda precisam ser conferidas no Desktop. A visualização abaixo é um gráfico estático gerado pelo Python.
 
+## Vitrine HTML — Retail Intelligence
+
+[![Visão Executiva — captura HTML](../../labs/comercial/gallery/executiva.png)](../../labs/comercial/README.md)
+
+[**Ver os três dashboards e a galeria**](../../labs/comercial/README.md) · [Código HTML](../../labs/comercial/index.html)
+
+A vitrine interativa utiliza os CSVs tratados existentes. Não representa uma nova homologação Power BI.
+
+<details>
+<summary>Gráfico estático original</summary>
+
 ![Receita líquida por loja em dados sintéticos](resultados/visao-geral.svg)
+
+</details>
 
 ## Resultados da execução de demonstração
 

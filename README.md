@@ -111,3 +111,9 @@ Os estudos são materiais de demonstração. Bases reais exigem revisão de regr
 [![EquipAnalytics — Data Quality Center](labs/equipanalytics/gallery/pipeline.png)](labs/equipanalytics/README.md)
 
 [**Explorar os três dashboards HTML**](labs/equipanalytics/README.md) · [Case técnico](projetos/big-data-equipamentos/README.md). Capturas reais do navegador, com evidência CI histórica e amostra operacional separadas.
+
+## Análise Comercial — Retail Intelligence
+
+[![Retail Intelligence — vitrine HTML](labs/comercial/gallery/executiva.png)](labs/comercial/README.md)
+
+[**Explorar os três dashboards HTML**](labs/comercial/README.md) · [Case técnico](projetos/analise-comercial/README.md).
