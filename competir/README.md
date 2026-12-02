@@ -18,3 +18,9 @@ Chromium: 1440, 768, 390 e 320 px; três perfis e seis módulos em cada resoluç
 Demonstração HTML/JS em memória com três perfis compartilhando estado. Organizador cria e publica evento fictício, define vagas e convida fotógrafo. Fotógrafo pode recusar ou aceitar o convite, preparar três prévias vetoriais fictícias e vincular galeria. Visitante consulta evento publicado, simula uma inscrição e calcula cotação de fotos. Exportação JSON e reinicialização. Sem autenticação real, upload, reserva válida, cobrança, comunicação ou acesso ao backend.
 
 Validação Chromium em 1440, 768, 390 e 320 px: quatro fluxos ponta a ponta aprovados, incluindo bloqueios de ordem, recusa/reenvio, aceite, vínculo, inscrição única, soma de cotação, exportação, reset e ausência de requisições externas. Capturas: [organizador](demo-organizer.png), [fotógrafo](demo-photographer.png), [visitante](demo-visitor.png), [mobile](demo-mobile.png).
+
+## EXP-03D — Case profissional e desempenho
+
+[Case completo](CASE.md), [captura do case](case-preview.png) e [benchmark visual](performance-preview.png). Contexto, solução Full Stack, decisões arquiteturais, evolução por POCs, evidências e limites. Benchmark histórico SQL pareado: 299,194 para 103,260 ms, redução p95 de 65,5%, sem SLA. Métricas HTTP separadas.
+
+Regressão Chromium 1440/768/390/320 px: primeira execução detectou overflow da navegação mobile; corrigido o wrap local, reteste 4/4 PASS para case, proporção do gráfico, arquitetura e três jornadas, sem erros JS ou requisições externas. Nenhuma alteração no protótipo privado.
