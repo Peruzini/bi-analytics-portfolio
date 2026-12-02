@@ -24,3 +24,9 @@ Validação Chromium em 1440, 768, 390 e 320 px: quatro fluxos ponta a ponta apr
 [Case completo](CASE.md), [captura do case](case-preview.png) e [benchmark visual](performance-preview.png). Contexto, solução Full Stack, decisões arquiteturais, evolução por POCs, evidências e limites. Benchmark histórico SQL pareado: 299,194 para 103,260 ms, redução p95 de 65,5%, sem SLA. Métricas HTTP separadas.
 
 Regressão Chromium 1440/768/390/320 px: primeira execução detectou overflow da navegação mobile; corrigido o wrap local, reteste 4/4 PASS para case, proporção do gráfico, arquitetura e três jornadas, sem erros JS ou requisições externas. Nenhuma alteração no protótipo privado.
+
+## EXP-03E — Integração ao portfólio
+
+COMPETIR integrado à categoria Software Engineering & Automation, preservando Cyber Átria, Radar B3 e os seis cases de dados. Contagem geral: nove cases, vinte dashboards, três laboratórios de software. [Captura da seção](../assets/showcase/software-section.png).
+
+Regressão Chromium 1440/768/390/320 px: 6+3 cards, filtros analíticos, imagens, navegação dos três cases e jornada integrada COMPETIR aprovados.
