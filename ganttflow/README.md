@@ -72,3 +72,11 @@ CI [47912324856](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs
 ## PORTFOLIO-GF-03B3 — Capacidades e benefícios
 
 Substituição das duas apresentações estáticas redundantes por seis capacidades vinculadas à decisão de negócio (EAP, prazo, execução, dependências, exploração e integração nativa), com cenário sintético +10 dias / 47% / 2 atrasadas e CTA para laboratório. Sem comparação não verificada com concorrentes, promessa de cálculo de caminho crítico, ROI ou disponibilidade comercial. Diferenças entre candidato nativo e demonstração HTML explícitas. Laboratório e demais seções preservados byte a byte, scripts intactos. Regressão ampliada para seção responsiva e consistência dos indicadores; renderização e publicação pendentes.
+
+### Homologação GF-03B3
+
+CI [47912875204](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/47912875204) concluído com sucesso.
+
+## PORTFOLIO-GF-03B4 — Contato e oportunidades
+
+Seção de contato com três jornadas (clientes, parceiros, recrutadores), sugestões de assunto, CTA para o LinkedIn profissional já publicado e âncora de perfil do portfólio. Acesso pelo menu e rodapé. Sem formulário, coleta de dados própria, mensagens automáticas, e-mail novo, preço ou promessa de disponibilidade; estágio comercial explicitado. Laboratório, scripts e dados preservados. Regressão ampliada para destinos e responsividade. Publicação e inspeção visual pendentes.

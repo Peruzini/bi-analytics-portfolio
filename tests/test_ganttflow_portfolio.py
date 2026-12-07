@@ -36,6 +36,16 @@ def main():
             assert caps.locator(".gf-decision-metrics strong").all_inner_texts() == ["+10 dias", "47%", "2"]
             assert caps.locator(".gf-capability").evaluate_all("(els) => els.every(el => el.getBoundingClientRect().right <= innerWidth + 1 && el.scrollWidth <= el.clientWidth + 1)")
             assert caps.locator(".gf-decision-metrics").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
+            contact = page.locator("#contato")
+            assert contact.locator(".gf-contact-card").count() == 3
+            assert contact.locator(".gf-contact-card").evaluate_all("(els) => els.map(el => el.dataset.audience)") == ["clientes", "parceiros", "recrutadores"]
+            assert contact.locator('a[href="https://www.linkedin.com/in/peruzini-rafael/"]').count() == 4
+            assert contact.locator('a[href="../#sobre"]').count() == 1
+            assert contact.locator("form").count() == 0
+            assert page.locator('nav a[href="#contato"]').count() == 1
+            assert page.locator('footer a[href="#contato"]').count() == 1
+            assert contact.locator(".gf-contact-card").evaluate_all("(els) => els.every(el => el.getBoundingClientRect().right <= innerWidth + 1 && el.scrollWidth <= el.clientWidth + 1)")
+            assert contact.locator(".gf-contact-shell").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
             advanced = page.locator("#lab-advanced")
             if width <= 720:
                 assert not advanced.evaluate("(el) => el.open")
