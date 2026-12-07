@@ -1,20 +1,42 @@
-﻿# GanttFlow — Vitrine de visual personalizado Power BI
+# GanttFlow — Project Controls for Power BI
 
-Case público estático e independente do visual privado. Apresenta uma prévia ilustrativa de cronograma, seis módulos interativos, contrato de 22 papéis de dados em quatro grupos, controles de qualidade e limites do roadmap.
+**Visual personalizado próprio · Candidato 0.1.0.27 · 07/12/2026**
 
-Baseline auditado: 3ef27dd (29/09/2026 BRT), versão 0.1.0.3. 27 registros no CSV de demonstração privado, seis grupos de formatação declarados, cinco indicadores temporais derivados. Sete workflows consecutivos aprovados; run 36649852361 confirmou typecheck, lint, empacotamento, auditoria de dependências de produção e artefato .pbiviz. A vitrine não distribui o pacote, não executa o visual original, não afirma homologação no Desktop nem certificação AppSource.
+[Experimentar laboratório HTML](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao) · [Vitrine do produto](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/)
 
-[Site](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/)
+![Laboratório HTML independente](lab-preview.png)
 
-[Captura desktop](preview.png) · [Captura mobile](mobile.png)
+## Problema e solução
+Transformar dados de atividades em cronogramas executivos no Power BI: EAP hierárquica, progresso, marcos, baseline/forecast/actual, desvios, dependências e interação com filtros. Produto dirigido a PMOs, engenharia e planejamento.
 
+## Evidência nativa representativa
+Versão 0.1.0.27: 22 papéis de dados preservados em dois visuais; teste de completude segmentada, com 5/5 testes unitários do carregador e typecheck/lint/build aprovados na etapa. Seis temas, três idiomas, tooltip premium, legenda configurável, zoom, busca, filtros e hierarquia interativa validados em ciclos anteriores representativos.
 
-## EXP-04B — Validação da vitrine
+| Registros de origem | Recebidos | Atividades | Estado |
+|---:|---:|---:|---|
+| 2.999 | 2.999 | 2.848 | Íntegro |
+| 3.000 | 3.000 | 2.849 | Alerta preventivo |
+| 3.001 | 3.001 | 2.850 | Íntegro |
+| 5.000 | 5.000 | 4.749 | Íntegro |
+
+A contagem de atividades não inclui todos os registros de resumo. O aviso em 3.000 protege contra falsa confirmação de completude. O teste não constitui benchmark de desempenho sustentado nem garantia de capacidade universal.
+
+## Laboratório público
+27 registros sintéticos, 22 atividades-folha, cinco marcos e desvio final +10 dias. Busca, filtros, ancestrais, zoom semanal/mensal, baseline e detalhes. Implementação HTML independente, não o visual nativo. Capturas públicas são da demonstração HTML. Nenhum código comercial, PBIVIZ ou PBIX privado distribuído.
+
+## Maturidade
+Candidato funcional com validação representativa no Desktop; comercialização em preparação. Power BI Service, desempenho sustentado, ciclo de vida, revisão de dependências, licenciamento e AppSource permanecem pendentes. Não anunciado como certificado Microsoft ou publicado na loja.
+
+**Stack:** TypeScript, Power BI Visual SDK, DOM/HTML/Less, testes, versionamento Git e empacotamento PBIVIZ.
+
+## Histórico do laboratório HTML
+
+### EXP-04B — Validação da vitrine
 
 Chromium 1440/768/390/320 px: seis módulos e quatro grupos de campos em cada resolução, totalizando 40 combinações interativas; 22 papéis de dados distintos, sete linhas do cronograma ilustrativo, sem overflow da página, erros JavaScript ou requisições externas. Capturas da vitrine HTML, não do visual nativo.
 
 ## EXP-04C — Laboratório interativo de cronograma
 
-Utiliza 27 registros sintéticos do CSV de demonstração auditado (3ef27dd), com subconjunto de campos de identificação, datas, progresso e responsável. 22 atividades-folha, cinco marcos, desvio final de +10 dias corridos. Hierarquia navegável, busca, filtro de status com ancestrais, escala mensal/semanal, baseline alternável, seleção e detalhes. O laboratório HTML é uma implementação independente; recursos adicionais não representam funcionalidades homologadas no visual Power BI original.
+Utiliza 27 registros sintéticos do CSV de demonstração auditado (3ef27dd), com subconjunto de campos de identificação, datas, progresso e responsável. 22 atividades-folha, cinco marcos, desvio final de +10 dias corridos. Hierarquia navegável, busca, filtro de status com ancestrais, escala mensal/semanal, baseline alternável, seleção e detalhes. O laboratório HTML é uma implementação independente; não constitui evidência de validação nativa; consulte os resultados acima.
 
 Regressão Chromium 1440/768/390/320 px: hierarquia, filtros, datas, desvios, escala, baseline, seleção e reset aprovados. Ajustado overflow de um rótulo em 320 px e retestado 4/4. Sem requisições externas ou erros JS durante os testes. [Desktop](lab-preview.png) · [Mobile](lab-mobile.png).
