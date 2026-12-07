@@ -80,3 +80,7 @@ CI [47912875204](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs
 ## PORTFOLIO-GF-03B4 — Contato e oportunidades
 
 Seção de contato com três jornadas (clientes, parceiros, recrutadores), sugestões de assunto, CTA para o LinkedIn profissional já publicado e âncora de perfil do portfólio. Acesso pelo menu e rodapé. Sem formulário, coleta de dados própria, mensagens automáticas, e-mail novo, preço ou promessa de disponibilidade; estágio comercial explicitado. Laboratório, scripts e dados preservados. Regressão ampliada para destinos e responsividade. Publicação e inspeção visual pendentes.
+
+### GF-03B4-R1 e GF-03C — integração profissional
+
+CI 47915004361 reportou overflow global em 768 px depois da inclusão de Contato no menu; hipótese principal: largura mínima da navegação. Reorganização da navegação em segunda linha no tablet, sem ocultar overflow global. Página principal agora apresenta GanttFlow como case autoral, elimina duplicação da captura do Hero, vincula competências a evidências e prioriza acesso aos demais cases. README principal alinhado. Testes da landing adicionados ao workflow existente, preservada regressão integral do laboratório. Homologação e capturas finais pendentes.

@@ -1,5 +1,6 @@
 """Browser regression for the public standalone GanttFlow lab."""
 import os
+from urllib.parse import urljoin
 from playwright.sync_api import expect, sync_playwright
 
 URL = os.environ.get("GANTTFLOW_URL", "http://127.0.0.1:8765/ganttflow/")
@@ -11,6 +12,42 @@ def open_advanced(page):
         panel.locator("summary").click()
     expect(page.locator("#lab-theme")).to_be_visible(timeout=5000)
     expect(page.locator("#lab-collapse")).to_be_visible(timeout=5000)
+
+
+def assert_no_overflow(page, width):
+    details = page.evaluate("""() => ({
+        width: document.documentElement.scrollWidth,
+        viewport: innerWidth,
+        offenders: Array.from(document.querySelectorAll('body *')).filter(el => {
+            const r = el.getBoundingClientRect();
+            return r.width && r.right > innerWidth + 1 && !el.closest('.lab-scroll, .gf-scroll, .data-table');
+        }).slice(0, 12).map(el => [el.tagName, el.id, String(el.className), Math.round(el.getBoundingClientRect().right)])
+    })""")
+    assert details["width"] <= width + 1, f"page overflow {width}: {details}"
+
+
+def validate_portfolio(browser, width):
+    page = browser.new_page(viewport={"width": width, "height": 900})
+    errors = []
+    page.on("pageerror", lambda exc: errors.append(str(exc)))
+    page.goto(urljoin(URL, "../"), wait_until="networkidle")
+    featured = page.locator("#destaque")
+    assert featured.locator(".gf-skill-grid article").count() == 3
+    assert featured.locator(".gf-professional-metrics strong").all_inner_texts() == ["22", "5.000/5.000", "6", "3"]
+    assert featured.locator('a[href="ganttflow/"]').count() == 1
+    assert featured.locator('a[href="ganttflow/#demonstracao"]').count() == 1
+    assert featured.locator('a[href="ganttflow/#evidencias"]').count() == 1
+    assert page.locator(".hero-visual img").evaluate("(img) => img.complete && img.naturalWidth > 0")
+    assert page.locator("#cases .case").count() == 6
+    assert page.locator("#software .software-card").count() == 3
+    for area, count in [("bi", 4), ("ae", 1), ("de", 1), ("all", 6)]:
+        page.locator(f'[data-filter="{area}"]').click()
+        assert page.locator("#cases .case:visible").count() == count
+    assert_no_overflow(page, width)
+    assert not errors, errors
+    page.screenshot(path=f"ganttflow-test-output/portfolio-{width}.png", full_page=True)
+    print(f"PASS Portfolio {width}px")
+    page.close()
 
 
 def main():
@@ -107,7 +144,7 @@ def main():
             assert page.locator("#lab-count").inner_text() == "27"
             assert page.locator(".lab-forecast").count() == 27
             assert page.locator(".lab-link-overlay").count() == 0
-            assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), f"page overflow {width}"
+            assert_no_overflow(page, width)
             assert not errors, errors
             print(f"PASS GanttFlow {width}px")
             os.makedirs("ganttflow-test-output", exist_ok=True)
@@ -116,6 +153,7 @@ def main():
                 expect(page.locator("#lab-theme")).not_to_be_visible(timeout=5000)
             page.screenshot(path=f"ganttflow-test-output/ganttflow-{width}.png", full_page=True)
             page.close()
+            validate_portfolio(browser, width)
         browser.close()
 
 
