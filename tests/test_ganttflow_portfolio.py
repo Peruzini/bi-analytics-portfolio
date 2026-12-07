@@ -13,6 +13,13 @@ def main():
             errors = []
             page.on("pageerror", lambda exc: errors.append(str(exc)))
             page.goto(URL, wait_until="networkidle")
+            hero = page.locator(".gf-commercial-hero")
+            assert hero.locator("h1").inner_text() == "GanttFlow."
+            assert hero.locator("a.btn.primary").get_attribute("href") == "#demonstracao"
+            assert hero.locator("a.btn.secondary").get_attribute("href") == "#evidencias"
+            assert hero.locator(".gf-preview-link img").evaluate("(img) => img.complete && img.naturalWidth > 0")
+            assert "Comercialização em preparação" in hero.inner_text()
+            assert hero.locator(".gf-hero-preview").evaluate("(el) => el.getBoundingClientRect().right <= window.innerWidth + 1")
             assert page.locator("#lab-count").inner_text() == "27"
             assert page.locator("#lab-leaves").inner_text() == "22"
             assert page.locator("#lab-milestones").inner_text() == "5"

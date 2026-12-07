@@ -1,7 +1,7 @@
 name: PORTFOLIO-GF-02 Browser regression
 on:
   push:
-    branches: ['portfolio/gf-02-premium', 'main']
+    branches: ['portfolio/gf-02-premium', 'portfolio/gf-03b1-commercial-hero', 'main']
     paths: ['ganttflow/**', 'tests/test_ganttflow_portfolio.py', '.github/workflows/ganttflow-portfolio.yml']
 permissions:
   contents: read

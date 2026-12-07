@@ -48,3 +48,7 @@ Nova apresentação de produto, laboratório antecipado na jornada, seis KPIs co
 ## PORTFOLIO-GF-02B — Capturas premium
 
 Regressão Chromium 1440/768/390/320 px aprovada ([CI 47896870579](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/47896870579)). Capturas desktop e mobile geradas por runner Windows próprio via WSL/Chromium sobre o commit público 716c2b9, com validação de KPIs, largura e ausência de erros JavaScript. Transferência com igualdade do Git blob SHA. [Desktop](lab-preview.png) · [Mobile](lab-mobile.png). Inspeção visual humana não registrada. SHA-256 desktop `6d113ccbea91c3ec43e0d82bcaf321e506754e2c338976eede978e640b551d11`; mobile `72ee5dd761fdeba0bce3a9109f0078ff3f5a1c73468050f402843c24bf6450d8`.
+
+## PORTFOLIO-GF-03B1 — Hero comercial
+
+Hero reposicionado como Executive Project Controls para Power BI, com benefícios de negócio, CTAs para demonstração e evidências, e captura real do laboratório HTML com recorte de prévia. Candidato funcional e comercialização em preparação explícitos. Preservados os scripts, o laboratório, os dados e as capturas existentes. Inspeção do novo Hero renderizado pendente de homologação; não implica disponibilidade comercial, certificação ou nova validação nativa.
