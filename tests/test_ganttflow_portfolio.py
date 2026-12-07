@@ -28,6 +28,14 @@ def main():
             assert hero.locator(".gf-preview-link img").evaluate("(img) => img.complete && img.naturalWidth > 0")
             assert "Comercialização em preparação" in hero.inner_text()
             assert hero.locator(".gf-hero-preview").evaluate("(el) => el.getBoundingClientRect().right <= window.innerWidth + 1")
+            caps = page.locator("#produto")
+            assert caps.locator(".gf-capability").count() == 6
+            assert caps.locator(".gf-cap-outcome").count() == 6
+            assert caps.locator(".gf-decision-copy a").get_attribute("href") == "#demonstracao"
+            assert "não contém datas Actual" in caps.locator(".gf-cap-disclosure").inner_text()
+            assert caps.locator(".gf-decision-metrics strong").all_inner_texts() == ["+10 dias", "47%", "2"]
+            assert caps.locator(".gf-capability").evaluate_all("(els) => els.every(el => el.getBoundingClientRect().right <= innerWidth + 1 && el.scrollWidth <= el.clientWidth + 1)")
+            assert caps.locator(".gf-decision-metrics").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
             advanced = page.locator("#lab-advanced")
             if width <= 720:
                 assert not advanced.evaluate("(el) => el.open")

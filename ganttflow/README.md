@@ -64,3 +64,11 @@ CI 47908660714: desktop 1440 e tablet 768 aprovados; falha em 390 px por clique 
 ### GF-03B2-R2 — Causa raiz e persistência do painel
 
 CI 47909187623: desktop e tablet aprovados, falha em #lab-expand invisível após recolher hierarquia em 390 px. Causa confirmada no código: inicialização do painel responsivo e registro do listener estavam dentro de render(), fechando o painel a cada atualização e acumulando listeners. Inicialização movida para o escopo de configuração executado uma vez, preservando a escolha do usuário durante renderizações e mantendo adaptação ao breakpoint. Regressão ampliada para testar persistência aberta e fechada, sem reabrir artificialmente entre ações consecutivas. Nova execução pendente.
+
+### Homologação GF-03B2-R2
+
+CI [47912324856](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/47912324856) aprovado em 1440/768/390/320 px, incluindo persistência do painel responsivo.
+
+## PORTFOLIO-GF-03B3 — Capacidades e benefícios
+
+Substituição das duas apresentações estáticas redundantes por seis capacidades vinculadas à decisão de negócio (EAP, prazo, execução, dependências, exploração e integração nativa), com cenário sintético +10 dias / 47% / 2 atrasadas e CTA para laboratório. Sem comparação não verificada com concorrentes, promessa de cálculo de caminho crítico, ROI ou disponibilidade comercial. Diferenças entre candidato nativo e demonstração HTML explícitas. Laboratório e demais seções preservados byte a byte, scripts intactos. Regressão ampliada para seção responsiva e consistência dos indicadores; renderização e publicação pendentes.
