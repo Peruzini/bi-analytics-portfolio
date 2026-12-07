@@ -51,16 +51,21 @@ def main():
             page.locator('[data-view="delayed"]').click()
             assert page.locator("#lab-delayed").inner_text() == "2"
             assert page.locator("#lab-count").inner_text() == "5"
+            if width <= 720:
+                assert not advanced.evaluate("(el) => el.open"), "closed options must persist through filters"
             page.locator('[data-view="milestones"]').click()
             assert page.locator("#lab-milestones").inner_text() == "5"
             page.locator("#lab-reset").click()
             open_advanced(page)
             page.locator("#lab-collapse").click()
             assert page.locator("#lab-count").inner_text() == "1"
+            assert advanced.evaluate("(el) => el.open"), "options must stay open after collapse"
+            expect(page.locator("#lab-expand")).to_be_visible(timeout=5000)
             page.locator("#lab-expand").click()
             assert page.locator("#lab-count").inner_text() == "27"
             page.locator("#lab-search").fill("Transformer Manufacturing")
             assert page.locator("#lab-count").inner_text() == "3"
+            assert advanced.evaluate("(el) => el.open"), "options must stay open after search"
             page.locator('[data-task="124"] .lab-task').click()
             assert "Não fornecido" in page.locator("#lab-detail").inner_text()
             assert "Transformer Manufacturing" in page.locator("#lab-detail").inner_text()
@@ -74,6 +79,7 @@ def main():
             assert page.locator(".lab-shell").get_attribute("data-theme") == "dark"
             page.locator("#lab-links").check()
             assert page.locator(".lab-link-overlay path").count() == 9
+            assert advanced.evaluate("(el) => el.open"), "options must stay open after toggling links"
             page.locator("#lab-forecast").uncheck()
             assert page.locator(".lab-forecast").count() == 0
             page.locator("#lab-baseline").uncheck()

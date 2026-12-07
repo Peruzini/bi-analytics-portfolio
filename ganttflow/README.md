@@ -60,3 +60,7 @@ Mobile até 720 px: KPIs em 3 colunas, busca e filtros essenciais visíveis, op�
 ### GF-03B2-R1 — Regressão mobile
 
 CI 47908660714: desktop 1440 e tablet 768 aprovados; falha em 390 px por clique em #lab-collapse invisível após interação com painel recolhível. Teste ajustado para abrir o painel e confirmar visibilidade antes de acionar controles avançados, preservando todas as verificações funcionais. Captura mobile com painel fechado. Nova execução pendente.
+
+### GF-03B2-R2 — Causa raiz e persistência do painel
+
+CI 47909187623: desktop e tablet aprovados, falha em #lab-expand invisível após recolher hierarquia em 390 px. Causa confirmada no código: inicialização do painel responsivo e registro do listener estavam dentro de render(), fechando o painel a cada atualização e acumulando listeners. Inicialização movida para o escopo de configuração executado uma vez, preservando a escolha do usuário durante renderizações e mantendo adaptação ao breakpoint. Regressão ampliada para testar persistência aberta e fechada, sem reabrir artificialmente entre ações consecutivas. Nova execução pendente.
