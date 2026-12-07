@@ -52,3 +52,7 @@ Regressão Chromium 1440/768/390/320 px aprovada ([CI 47896870579](https://githu
 ## PORTFOLIO-GF-03B1 — Hero comercial
 
 Hero reposicionado como Executive Project Controls para Power BI, com benefícios de negócio, CTAs para demonstração e evidências, e captura real do laboratório HTML com recorte de prévia. Candidato funcional e comercialização em preparação explícitos. Preservados os scripts, o laboratório, os dados e as capturas existentes. Inspeção do novo Hero renderizado pendente de homologação; não implica disponibilidade comercial, certificação ou nova validação nativa.
+
+## PORTFOLIO-GF-03B2 — Laboratório responsivo
+
+Mobile até 720 px: KPIs em 3 colunas, busca e filtros essenciais visíveis, opções de visualização recolhíveis por padrão, visões rápidas compactas, instrução de rolagem explícita, coluna fixa proporcional e nomes em até duas linhas com título completo preservado. Foco temporal considera a largura da coluna fixa. Desktop mantém opções abertas. Não modifica os 27 registros, fórmulas, vínculos, temas ou semântica de indicadores. Capturas anteriores não representam esta revisão; atualizar após regressão e inspeção visual.

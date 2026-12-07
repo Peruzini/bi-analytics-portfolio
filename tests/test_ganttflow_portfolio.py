@@ -20,6 +20,21 @@ def main():
             assert hero.locator(".gf-preview-link img").evaluate("(img) => img.complete && img.naturalWidth > 0")
             assert "Comercialização em preparação" in hero.inner_text()
             assert hero.locator(".gf-hero-preview").evaluate("(el) => el.getBoundingClientRect().right <= window.innerWidth + 1")
+            advanced = page.locator("#lab-advanced")
+            if width <= 720:
+                assert not advanced.evaluate("(el) => el.open")
+                assert page.locator("#lab-search").is_visible()
+                assert page.locator("#lab-scale").is_visible()
+                assert not page.locator("#lab-theme").is_visible()
+                assert page.locator(".lab-scroll").evaluate("(el) => el.clientWidth - el.querySelector('.lab-left').offsetWidth >= 110")
+                assert page.locator(".lab-kpis").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
+                advanced.locator("summary").click()
+                assert page.locator("#lab-theme").is_visible()
+                advanced.locator("summary").click()
+                assert not page.locator("#lab-theme").is_visible()
+                advanced.locator("summary").click()
+            else:
+                assert advanced.evaluate("(el) => el.open")
             assert page.locator("#lab-count").inner_text() == "27"
             assert page.locator("#lab-leaves").inner_text() == "22"
             assert page.locator("#lab-milestones").inner_text() == "5"
