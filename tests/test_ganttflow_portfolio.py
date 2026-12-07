@@ -1,8 +1,16 @@
 """Browser regression for the public standalone GanttFlow lab."""
 import os
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 URL = os.environ.get("GANTTFLOW_URL", "http://127.0.0.1:8765/ganttflow/")
+
+
+def open_advanced(page):
+    panel = page.locator("#lab-advanced")
+    if not panel.evaluate("(el) => el.open"):
+        panel.locator("summary").click()
+    expect(page.locator("#lab-theme")).to_be_visible(timeout=5000)
+    expect(page.locator("#lab-collapse")).to_be_visible(timeout=5000)
 
 
 def main():
@@ -28,11 +36,10 @@ def main():
                 assert not page.locator("#lab-theme").is_visible()
                 assert page.locator(".lab-scroll").evaluate("(el) => el.clientWidth - el.querySelector('.lab-left').offsetWidth >= 110")
                 assert page.locator(".lab-kpis").evaluate("(el) => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 3
+                open_advanced(page)
                 advanced.locator("summary").click()
-                assert page.locator("#lab-theme").is_visible()
-                advanced.locator("summary").click()
-                assert not page.locator("#lab-theme").is_visible()
-                advanced.locator("summary").click()
+                expect(page.locator("#lab-theme")).not_to_be_visible(timeout=5000)
+                assert not advanced.evaluate("(el) => el.open")
             else:
                 assert advanced.evaluate("(el) => el.open")
             assert page.locator("#lab-count").inner_text() == "27"
@@ -47,6 +54,7 @@ def main():
             page.locator('[data-view="milestones"]').click()
             assert page.locator("#lab-milestones").inner_text() == "5"
             page.locator("#lab-reset").click()
+            open_advanced(page)
             page.locator("#lab-collapse").click()
             assert page.locator("#lab-count").inner_text() == "1"
             page.locator("#lab-expand").click()
@@ -61,6 +69,7 @@ def main():
             assert page.locator("#lab-chart").evaluate("(el) => el.classList.contains('day')")
             page.locator("#lab-focus").click()
             assert page.locator(".lab-scroll").evaluate("(el) => el.scrollLeft") > 0
+            open_advanced(page)
             page.locator("#lab-theme").select_option("dark")
             assert page.locator(".lab-shell").get_attribute("data-theme") == "dark"
             page.locator("#lab-links").check()
@@ -78,6 +87,9 @@ def main():
             assert not errors, errors
             print(f"PASS GanttFlow {width}px")
             os.makedirs("ganttflow-test-output", exist_ok=True)
+            if width <= 720 and advanced.evaluate("(el) => el.open"):
+                advanced.locator("summary").click()
+                expect(page.locator("#lab-theme")).not_to_be_visible(timeout=5000)
             page.screenshot(path=f"ganttflow-test-output/ganttflow-{width}.png", full_page=True)
             page.close()
         browser.close()

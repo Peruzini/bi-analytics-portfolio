@@ -56,3 +56,7 @@ Hero reposicionado como Executive Project Controls para Power BI, com benefício
 ## PORTFOLIO-GF-03B2 — Laboratório responsivo
 
 Mobile até 720 px: KPIs em 3 colunas, busca e filtros essenciais visíveis, opções de visualização recolhíveis por padrão, visões rápidas compactas, instrução de rolagem explícita, coluna fixa proporcional e nomes em até duas linhas com título completo preservado. Foco temporal considera a largura da coluna fixa. Desktop mantém opções abertas. Não modifica os 27 registros, fórmulas, vínculos, temas ou semântica de indicadores. Capturas anteriores não representam esta revisão; atualizar após regressão e inspeção visual.
+
+### GF-03B2-R1 — Regressão mobile
+
+CI 47908660714: desktop 1440 e tablet 768 aprovados; falha em 390 px por clique em #lab-collapse invisível após interação com painel recolhível. Teste ajustado para abrir o painel e confirmar visibilidade antes de acionar controles avançados, preservando todas as verificações funcionais. Captura mobile com painel fechado. Nova execução pendente.
