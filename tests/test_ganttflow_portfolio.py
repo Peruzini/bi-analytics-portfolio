@@ -1,0 +1,65 @@
+"""Browser regression for the public standalone GanttFlow lab."""
+import os
+from playwright.sync_api import sync_playwright
+
+URL = os.environ.get("GANTTFLOW_URL", "http://127.0.0.1:8765/ganttflow/")
+
+
+def main():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        for width in (1440, 768, 390, 320):
+            page = browser.new_page(viewport={"width": width, "height": 900})
+            errors = []
+            page.on("pageerror", lambda exc: errors.append(str(exc)))
+            page.goto(URL, wait_until="networkidle")
+            assert page.locator("#lab-count").inner_text() == "27"
+            assert page.locator("#lab-leaves").inner_text() == "22"
+            assert page.locator("#lab-milestones").inner_text() == "5"
+            assert page.locator("#lab-variance").inner_text() == "+10 d"
+            assert page.locator("#lab-progress").inner_text() == "47%"
+            assert page.locator("#lab-delayed").inner_text() == "2"
+            page.locator('[data-view="delayed"]').click()
+            assert page.locator("#lab-delayed").inner_text() == "2"
+            assert page.locator("#lab-count").inner_text() == "5"
+            page.locator('[data-view="milestones"]').click()
+            assert page.locator("#lab-milestones").inner_text() == "5"
+            page.locator("#lab-reset").click()
+            page.locator("#lab-collapse").click()
+            assert page.locator("#lab-count").inner_text() == "1"
+            page.locator("#lab-expand").click()
+            assert page.locator("#lab-count").inner_text() == "27"
+            page.locator("#lab-search").fill("Transformer Manufacturing")
+            assert page.locator("#lab-count").inner_text() == "3"
+            page.locator('[data-task="124"] .lab-task').click()
+            assert "Não fornecido" in page.locator("#lab-detail").inner_text()
+            assert "Transformer Manufacturing" in page.locator("#lab-detail").inner_text()
+            page.locator("#lab-reset").click()
+            page.locator("#lab-scale").select_option("day")
+            assert page.locator("#lab-chart").evaluate("(el) => el.classList.contains('day')")
+            page.locator("#lab-focus").click()
+            assert page.locator(".lab-scroll").evaluate("(el) => el.scrollLeft") > 0
+            page.locator("#lab-theme").select_option("dark")
+            assert page.locator(".lab-shell").get_attribute("data-theme") == "dark"
+            page.locator("#lab-links").check()
+            assert page.locator(".lab-link-overlay path").count() == 9
+            page.locator("#lab-forecast").uncheck()
+            assert page.locator(".lab-forecast").count() == 0
+            page.locator("#lab-baseline").uncheck()
+            assert page.locator(".lab-base").count() == 0
+            page.locator("#lab-reset").click()
+            assert page.locator(".lab-shell").get_attribute("data-theme") == "executive"
+            assert page.locator("#lab-count").inner_text() == "27"
+            assert page.locator(".lab-forecast").count() == 27
+            assert page.locator(".lab-link-overlay").count() == 0
+            assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"), f"page overflow {width}"
+            assert not errors, errors
+            print(f"PASS GanttFlow {width}px")
+            os.makedirs("ganttflow-test-output", exist_ok=True)
+            page.screenshot(path=f"ganttflow-test-output/ganttflow-{width}.png", full_page=True)
+            page.close()
+        browser.close()
+
+
+if __name__ == "__main__":
+    main()

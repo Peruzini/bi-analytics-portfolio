@@ -40,3 +40,7 @@ Chromium 1440/768/390/320 px: seis módulos e quatro grupos de campos em cada re
 Utiliza 27 registros sintéticos do CSV de demonstração auditado (3ef27dd), com subconjunto de campos de identificação, datas, progresso e responsável. 22 atividades-folha, cinco marcos, desvio final de +10 dias corridos. Hierarquia navegável, busca, filtro de status com ancestrais, escala mensal/semanal, baseline alternável, seleção e detalhes. O laboratório HTML é uma implementação independente; não constitui evidência de validação nativa; consulte os resultados acima.
 
 Regressão Chromium 1440/768/390/320 px: hierarquia, filtros, datas, desvios, escala, baseline, seleção e reset aprovados. Ajustado overflow de um rótulo em 320 px e retestado 4/4. Sem requisições externas ou erros JS durante os testes. [Desktop](lab-preview.png) · [Mobile](lab-mobile.png).
+
+## PORTFOLIO-GF-02 — Vitrine e laboratório premium
+
+Nova apresentação de produto, laboratório antecipado na jornada, seis KPIs com escopos explícitos, visões rápidas, escalas diária/semanal/mensal, três temas HTML, foco na referência, marcadores de forecast e dependências ilustrativas opcionais. Os vínculos foram adicionados exclusivamente à demonstração pública; não constituem dados de origem nem validação das dependências nativas. O CSV original não fornece Actual; o laboratório não inventa datas realizadas. As capturas existentes são históricas da versão HTML anterior, não do visual nativo. Candidato nativo 0.1.0.27 permanece a referência de evidência, comercialização e AppSource pendentes.
