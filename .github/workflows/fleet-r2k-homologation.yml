@@ -1,0 +1,30 @@
+name: UX-03A1-R2K static acceptance gate
+on:
+  push:
+    branches: ['portfolio/v3-ux-03a1-r2k-homologation']
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run existing UX and functional contracts
+        run: |
+          python -m unittest discover -s tests -p test_ux03a1_pilot.py -v
+          python -m unittest discover -s tests -p test_fleet_functional.py -v
+      - name: Audit candidate integrity and mobile inventory
+        run: python tests/audit_ux03a1_r2k.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fleet-r2k-static-evidence
+          path: fleet-r2k-evidence/
+          if-no-files-found: warn
