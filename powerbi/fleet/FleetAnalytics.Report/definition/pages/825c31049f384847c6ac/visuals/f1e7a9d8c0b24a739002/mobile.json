@@ -5,7 +5,7 @@
     "y": 80,
     "z": 2000,
     "width": 307,
-    "height": 68,
+    "height": 48,
     "tabOrder": 2000
   },
   "objects": {
@@ -27,13 +27,6 @@
                     "Value": "'#475569'"
                   }
                 }
-              }
-            }
-          },
-          "wordWrap": {
-            "expr": {
-              "Literal": {
-                "Value": "true"
               }
             }
           }

@@ -311,7 +311,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Atingimos a meta? Identifique o desvio e os ativos que exigem ação.'"
+                  "Value": "'Meta, desvios e ativos que exigem ação.'"
                 }
               }
             }
