@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainerMobileState/2.4.0/schema.json",
   "position": {
     "x": 8,
-    "y": 2736,
+    "y": 3672,
     "z": 34000,
     "width": 307,
     "height": 96,
@@ -27,13 +27,6 @@
                     "Value": "'#475569'"
                   }
                 }
-              }
-            }
-          },
-          "wordWrap": {
-            "expr": {
-              "Literal": {
-                "Value": "true"
               }
             }
           }
