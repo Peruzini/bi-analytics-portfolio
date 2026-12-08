@@ -92,3 +92,7 @@ CI [47915871580](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs
 ### GF-03E-R1 — revisão da captura
 
 A execução hospedada 48102611484 foi cancelada durante instalação do Chromium; nenhum teste de regressão chegou a executar. Runner próprio 48102700200 gerou as três capturas sobre 38629bd. Inspeção das capturas identificou empilhamento dos controles avançados no desktop: substituído display:contents por linha flex explícita e adicionado critério de altura compacta. Nova captura e regressão exigidas.
+
+### GF-03E — Capturas consolidadas
+
+Regressão [48105901965](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/48105901965) aprovada; runner próprio [48105962196](https://github.com/Peruzini/vtt-scene-compiler/actions/runs/48105962196) gerou as capturas de laboratório desktop/mobile e Hero da página principal sobre 85b6d82. Inspeção visual das três imagens: controles desktop em duas linhas, painel mobile fechado, Hero com captura renovada e métricas preservadas. Títulos longos no mobile permanecem truncados em duas linhas, com texto integral no detalhe. Capturas HTML, não do visual nativo. Identidade dos três blobs conferida na transferência. [Manifesto de evidência](capture-evidence.json).

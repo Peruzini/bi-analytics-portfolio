@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "source_commit": "85b6d82b351f75c53500258b4104f464007faab1",
+  "scope": "public HTML laboratory and portfolio landing, not native Power BI",
+  "captures": [
+    {
+      "file": "lab-preview.png",
+      "viewport": 1440,
+      "bytes": 134915,
+      "sha256": "3304a0403916eb84208a03d20c81068a82d246c1198ab1b49a26aecbab223b4a"
+    },
+    {
+      "file": "lab-mobile.png",
+      "viewport": 390,
+      "bytes": 95619,
+      "sha256": "6e79746a38da060b256fe0cbd1ab70c084200d38e211e8dc543b0065ce4a85da"
+    },
+    {
+      "file": "landing-preview.png",
+      "viewport": 1440,
+      "bytes": 446976,
+      "sha256": "a8665bd609ced55aeee46c1b6da2cecf29f3bea1a2ccbca0e54854fbf748c317"
+    }
+  ]
+}
