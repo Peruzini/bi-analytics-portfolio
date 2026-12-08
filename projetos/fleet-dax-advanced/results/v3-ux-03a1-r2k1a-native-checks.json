@@ -1,0 +1,129 @@
+{
+  "status": "DESKTOP_GEOMETRY_PASS_MOBILE_ACCESSIBILITY_HOLD",
+  "date": "2026-12-08",
+  "source": "3a6165dac1d1aa2b54197cede0a973225de56f62",
+  "priorEvidence": "v3-ux-03a1-r2k1-native-checks.json",
+  "groupMoves": [
+    {
+      "group": "Hero",
+      "original": 216,
+      "observed": 220,
+      "restored": 216,
+      "status": "PASS_UI",
+      "from": "R2K1A"
+    },
+    {
+      "group": "Alerta",
+      "original": 528,
+      "observed": 532,
+      "restored": 528,
+      "status": "PASS_UI",
+      "from": "R2K1"
+    },
+    {
+      "group": "Contextual",
+      "original": 792,
+      "observed": 796,
+      "restored": 792,
+      "status": "PASS_UI",
+      "from": "R2K1"
+    },
+    {
+      "group": "Disponibilidade",
+      "original": 1044,
+      "observed": 1048,
+      "restored": 1044,
+      "status": "PASS_UI",
+      "from": "R2K1A"
+    },
+    {
+      "group": "Custo",
+      "original": 1236,
+      "observed": 1240,
+      "restored": 1236,
+      "status": "PASS_UI",
+      "from": "R2K1A"
+    },
+    {
+      "group": "Navegação",
+      "original": 0,
+      "observed": 4,
+      "restored": 0,
+      "status": "PASS_UI",
+      "from": "R2K1A"
+    },
+    {
+      "group": "Tabela",
+      "original": 216,
+      "observed": 220,
+      "restored": 216,
+      "status": "PASS_UI",
+      "from": "R2K1A"
+    }
+  ],
+  "filters": [
+    {
+      "name": "Tipo",
+      "selection": "Caminhão",
+      "adherencePct": 96.28,
+      "source": "R2K1"
+    },
+    {
+      "name": "Período",
+      "selection": "2025-01",
+      "adherencePct": 98.12,
+      "productionDisplay": "43,0 mil t"
+    },
+    {
+      "name": "Área",
+      "selection": "Mina Norte",
+      "adherencePct": 96.3,
+      "productionDisplay": "345,2 mil t"
+    },
+    {
+      "name": "Equipamento",
+      "selection": "Caminhão 01",
+      "adherencePct": 94.88,
+      "productionDisplay": "105,3 mil t"
+    }
+  ],
+  "reopen": {
+    "oldPid": 39792,
+    "newPid": 26284,
+    "normalClose": true,
+    "saveDialogConfirmed": true,
+    "positions": 59,
+    "geometryDifferences": 0,
+    "groups": 7,
+    "children": 33,
+    "interactionCount": 152,
+    "explicitTabOrderRemoved": 26,
+    "originalGitDirty": 0,
+    "copyTrackedChanges": 175,
+    "adherencePct": 98,
+    "production": 1010178.2,
+    "target": 1030760,
+    "variance": -20581.8,
+    "activeFiltersLabel": "Sem filtros ativos"
+  },
+  "mobile": {
+    "nativePreview": "FAIL",
+    "subtitleTruncated": true,
+    "missingMobilePlacement": [
+      "Medidas.UX Desvio Exibicao",
+      "_UX_Design.LBL Filtros Ativos",
+      "Medidas.UX Hero Barra SVG",
+      "Medidas.UX Hero Delta",
+      "Medidas.UX Hero Referencia"
+    ],
+    "screenshotBlob": "e9593c62d022864dfdff58d51a7185e7493210e9",
+    "physicalDevice": "NOT_TESTED"
+  },
+  "navigation": {
+    "sidebarGroupIndependentButtons": 4,
+    "performancePageTabSync": "PASS_R2K1",
+    "sidebarCtrlClick": "INCONCLUSIVE_selected_false"
+  },
+  "accessibility": "HOLD_tab_order_serialization",
+  "decision": "No replication or merge; fix native mobile and accessibility, resolve lateral navigation."
+}
