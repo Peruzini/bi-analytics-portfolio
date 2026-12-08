@@ -1,0 +1,3 @@
+# R2K2B1 — Acabamento mobile
+
+Candidato e40a4a9. Nota concisa no dicionário, sem mudança de fórmula ou altText: Custo = combustível + manutenção. Base sintética e estado dos filtros continuam visíveis em seus próprios componentes; alteração textual também refletida no desktop. Tabela mobile com as sete projeções intactas, 652 px de largura nominal (antes 1.148), primeiras três colunas com 290 px nominais, fontes de 10 pt e espaçamento de linhas. Rolagem horizontal é intencional; não comprimir sete colunas em 307 px. Nenhuma geometria, configuração de tabela desktop ou medida DAX alterada. Auditoria valida alterações literais e vínculo das sete colunas. Renderização e rolagem nativa ainda exigem confirmação.

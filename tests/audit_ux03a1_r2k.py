@@ -22,7 +22,12 @@ def main():
         old = "Atingimos a meta? Identifique o desvio e os ativos que exigem ação."
         new = "Meta, desvios e ativos que exigem ação."
         assert original.count(old) == 1
-        assert current == original.replace(old, new), name
+        expected = original.replace(old, new)
+        if name.endswith("model.bim"):
+            note = "Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros."
+            assert expected.count(note) == 1
+            expected = expected.replace(note, "Custo = combustível + manutenção.")
+        assert current == expected, name
     page = read(PILOT / "page.json")
     visuals = {p.parent.name: read(p) for p in PILOT.glob("visuals/*/visual.json")}
     groups = {k: v for k, v in visuals.items() if "visualGroup" in v}
@@ -56,6 +61,17 @@ def main():
     assert all(m["position"]["width"] == 307 and m["position"]["x"] == 8 for m in ordered)
     assert all(m["position"]["height"] >= 72 for m in mobile)
     assert all(m["position"]["height"] >= 116 for m in mobile if m["type"] == "slicer")
+    table_id = "3ce9f418142478f499b7"
+    table = visuals[table_id]
+    columns = table["visual"]["query"]["queryState"]["Values"]["projections"]
+    desktop_widths = table["visual"]["objects"]["columnWidth"]
+    mobile_widths = read(PILOT / "visuals" / table_id / "mobile.json")["objects"]["columnWidth"]
+    assert len(columns) == len(mobile_widths) == 7
+    assert [c["queryRef"] for c in columns] == [c["selector"]["metadata"] for c in mobile_widths]
+    get_width = lambda c: int(c["properties"]["value"]["expr"]["Literal"]["Value"][:-1])
+    assert sum(map(get_width, desktop_widths)) == 1148
+    assert sum(map(get_width, mobile_widths)) == 652
+    assert sum(map(get_width, mobile_widths[:3])) == 290
     report = {"static": "PASS", "native": "PENDING", "source": BASE,
               "visuals": len(visuals), "groups": [
                   {"id": k, "children": sum(v.get("parentGroupName")==k for v in visuals.values()),
