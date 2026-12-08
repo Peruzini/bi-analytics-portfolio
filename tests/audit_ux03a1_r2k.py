@@ -14,7 +14,7 @@ def main():
     changed = subprocess.check_output(
         ["git", "diff", "--name-only", BASE, "HEAD", "--", "powerbi/fleet"],
         cwd=ROOT, text=True).splitlines()
-    assert not changed, changed
+    assert all(p.startswith("powerbi/fleet/FleetAnalytics.Report/definition/pages/825c31049f384847c6ac/visuals/") and p.endswith("/mobile.json") for p in changed), changed
     page = read(PILOT / "page.json")
     visuals = {p.parent.name: read(p) for p in PILOT.glob("visuals/*/visual.json")}
     groups = {k: v for k, v in visuals.items() if "visualGroup" in v}
@@ -39,7 +39,13 @@ def main():
         refs = [x.get("queryRef") for role in query.values() for x in role.get("projections", [])]
         mobile.append({"id": k, "type": v.get("visual", {}).get("visualType", "group"),
                        "parent": v.get("parentGroupName"), "position": pos, "refs": refs})
-    assert len(mobile) == 14
+    assert len(mobile) == 34
+    ordered = sorted(mobile, key=lambda m: m["position"]["y"])
+    assert all(a["position"]["y"] + a["position"]["height"] <= b["position"]["y"] for a,b in zip(ordered, ordered[1:]))
+    assert [m["position"]["tabOrder"] for m in ordered] == list(range(1000, 35000, 1000))
+    required = ["f1e7a9d8c0b24a739001","f1e7a9d8c0b24a739002","a103a1b0000000000001","d97c9b4796fa198fc28c","ca08750d692249f52488","b2050100000000000001","18ff10cbb80f8a8cb511","a103a100000000000007","a103e700000000000001","a103a1b0000000000006","a103d100000000000001","b2050100000000000003","a103a2a0000000000001","a103d100000000000002","a103a2a0000000000002","a103d300000000000012","a103a100000000000001","a103a2a0000000000003","a103d300000000000022","cdd9e76529dc81b1b4ef","a103a2a0000000000004","a103d300000000000032","b2050100000000000002","a103a2a0000000000005","a103d300000000000042","b2050100000000000004","a103a2a0000000000006","a103a1b0000000000007","8f9e4799e28920ec4893","b2050100000000000005","a103a1b0000000000008","a103eb00000000000002","3ce9f418142478f499b7","b2050100000000000006"]
+    assert [m["id"] for m in ordered] == required
+    assert all(m["position"]["width"] == 307 and m["position"]["x"] == 8 for m in ordered)
     report = {"static": "PASS", "native": "PENDING", "source": BASE,
               "visuals": len(visuals), "groups": [
                   {"id": k, "children": sum(v.get("parentGroupName")==k for v in visuals.values()),
@@ -47,7 +53,7 @@ def main():
                   for k,g in groups.items()],
               "measures": measures, "interactions": len(page["visualInteractions"]),
               "mobile": mobile, "mobile_native": "PENDING",
-              "model_and_report_unchanged": True}
+              "desktop_and_model_unchanged": True, "mobile_only_changes": changed, "keyboard_native": "PENDING"}
     out = ROOT / "fleet-r2k-evidence"
     out.mkdir(exist_ok=True)
     (out / "static.json").write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
