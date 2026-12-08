@@ -11,9 +11,9 @@
 
 [![Demonstração HTML independente do GanttFlow](ganttflow/lab-preview.png)](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/)
 
-**Visual personalizado para Project Controls** — TypeScript, Power BI Visual SDK, EAP, baseline/forecast/actual, dependências, temas e interação nativa. Candidato **0.1.0.27**: 22 papéis de dados preservados, completude de 5.000/5.000 registros em cenário representativo, seis temas e três idiomas. O desempenho sustentado, Service e distribuição comercial ainda estão em homologação.
+**Case autoral de engenharia de produto e BI** — visual personalizado para Project Controls, TypeScript, Power BI Visual SDK, EAP, baseline/forecast/actual, dependências, temas e interação nativa. Candidato **0.1.0.27**: 22 papéis de dados preservados, completude de 5.000/5.000 registros em cenário representativo, seis temas e três idiomas. Desempenho sustentado, Power BI Service e distribuição comercial permanecem pendentes.
 
-[**Experimentar GanttFlow ↗**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao) · [Case técnico](ganttflow/README.md)
+[**Experimentar GanttFlow ↗**](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#demonstracao) · [Case técnico](ganttflow/README.md) · [Evidências nativas](https://peruzini.github.io/bi-analytics-portfolio/ganttflow/#evidencias)
 
 A imagem é do laboratório HTML, não do visual nativo. Código e pacote do produto permanecem privados. Os 20 dashboards dos seis cases analíticos são contabilizados separadamente.
 
