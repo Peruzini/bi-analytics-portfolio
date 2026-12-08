@@ -102,6 +102,8 @@ def main():
                 assert not advanced.evaluate("(el) => el.open")
             else:
                 assert advanced.evaluate("(el) => el.open")
+                assert page.locator(".lab-advanced-grid").evaluate("(el) => getComputedStyle(el).display") == "flex"
+                assert page.locator(".lab-controls").evaluate("(el) => el.getBoundingClientRect().height < 200"), "desktop controls must remain compact"
             assert page.locator("#lab-count").inner_text() == "27"
             assert page.locator("#lab-leaves").inner_text() == "22"
             assert page.locator("#lab-milestones").inner_text() == "5"

@@ -88,3 +88,7 @@ CI 47915004361 reportou overflow global em 768 px depois da inclusão de Contato
 ## PORTFOLIO-GF-03E — Reconciliação pré-publicação
 
 CI [47915871580](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/47915871580) aprovou laboratório e página principal nas quatro resoluções. Integração com a atualização concorrente b956ef8 da main preserva integralmente o bloco de preço, links comerciais e três páginas legais, sem alterar valores ou política de comercialização. Nova regressão e capturas pendentes.
+
+### GF-03E-R1 — revisão da captura
+
+A execução hospedada 48102611484 foi cancelada durante instalação do Chromium; nenhum teste de regressão chegou a executar. Runner próprio 48102700200 gerou as três capturas sobre 38629bd. Inspeção das capturas identificou empilhamento dos controles avançados no desktop: substituído display:contents por linha flex explícita e adicionado critério de altura compacta. Nova captura e regressão exigidas.
