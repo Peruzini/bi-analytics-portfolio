@@ -83,6 +83,11 @@ def main():
             assert page.locator('footer a[href="#contato"]').count() == 1
             assert contact.locator(".gf-contact-card").evaluate_all("(els) => els.every(el => el.getBoundingClientRect().right <= innerWidth + 1 && el.scrollWidth <= el.clientWidth + 1)")
             assert contact.locator(".gf-contact-shell").evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
+            assert page.locator("#preco").count() == 1
+            assert "R$ 40,00" in page.locator("#preco").inner_text()
+            for legal in ("termos.html", "privacidade.html", "reembolso.html"):
+                assert page.locator(f'footer a[href="{legal}"]').count() == 1
+                assert page.request.get(urljoin(URL, legal)).ok
             advanced = page.locator("#lab-advanced")
             if width <= 720:
                 assert not advanced.evaluate("(el) => el.open")

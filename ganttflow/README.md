@@ -84,3 +84,7 @@ Seção de contato com três jornadas (clientes, parceiros, recrutadores), suges
 ### GF-03B4-R1 e GF-03C — integração profissional
 
 CI 47915004361 reportou overflow global em 768 px depois da inclusão de Contato no menu; hipótese principal: largura mínima da navegação. Reorganização da navegação em segunda linha no tablet, sem ocultar overflow global. Página principal agora apresenta GanttFlow como case autoral, elimina duplicação da captura do Hero, vincula competências a evidências e prioriza acesso aos demais cases. README principal alinhado. Testes da landing adicionados ao workflow existente, preservada regressão integral do laboratório. Homologação e capturas finais pendentes.
+
+## PORTFOLIO-GF-03E — Reconciliação pré-publicação
+
+CI [47915871580](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/47915871580) aprovou laboratório e página principal nas quatro resoluções. Integração com a atualização concorrente b956ef8 da main preserva integralmente o bloco de preço, links comerciais e três páginas legais, sem alterar valores ou política de comercialização. Nova regressão e capturas pendentes.
