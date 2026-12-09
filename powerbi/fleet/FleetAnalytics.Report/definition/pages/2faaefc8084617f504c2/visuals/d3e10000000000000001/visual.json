@@ -3,9 +3,9 @@
   "name": "d3e10000000000000001",
   "position": {
     "x": 916,
-    "y": 604,
+    "y": 704,
     "width": 500,
-    "height": 208,
+    "height": 240,
     "z": 19000,
     "tabOrder": 4000
   },
@@ -23,11 +23,11 @@
                       "Entity": "DimData"
                     }
                   },
-                  "Property": "AnoMes"
+                  "Property": "Inicio Mes UX"
                 }
               },
-              "queryRef": "DimData.AnoMes",
-              "nativeQueryRef": "AnoMes",
+              "queryRef": "DimData.Inicio Mes UX",
+              "nativeQueryRef": "Inicio Mes UX",
               "displayName": "Mês"
             }
           ]
@@ -62,7 +62,7 @@
                     "Entity": "DimData"
                   }
                 },
-                "Property": "AnoMes"
+                "Property": "Inicio Mes UX"
               }
             },
             "direction": "Ascending"
@@ -251,10 +251,42 @@
       "categoryAxis": [
         {
           "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scalar'"
+                }
+              }
+            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#475569'"
+                    }
+                  }
+                }
+              }
+            },
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

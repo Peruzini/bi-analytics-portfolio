@@ -15,11 +15,19 @@ def main():
     visual={p.parent.name:read(p) for p in P.glob("visuals/*/visual.json")}
     assert len(visual)==52 and len(orig)==15
     for k,v in orig.items():
-        assert k in visual and v["visual"].get("query")==visual[k]["visual"].get("query"),k
+        assert k in visual,k
+        expected=v["visual"].get("query")
+        if k=="d3e10000000000000001":
+            import copy
+            expected=copy.deepcopy(expected)
+            pilot=read(R/"powerbi/fleet/FleetAnalytics.Report/definition/pages/825c31049f384847c6ac/visuals/8f9e4799e28920ec4893/visual.json")["visual"]["query"]
+            expected["queryState"]["Category"]=pilot["queryState"]["Category"]
+            expected["sortDefinition"]=pilot["sortDefinition"]
+        assert expected==visual[k]["visual"].get("query"),k
         assert v["visual"].get("syncGroup")==visual[k]["visual"].get("syncGroup"),k
         assert v["visual"].get("drillFilterOtherVisuals")==visual[k]["visual"].get("drillFilterOtherVisuals"),k
     p=read(P/"page.json");b=old(prefix+"page.json")
-    assert p["width"]==1440 and p["height"]==1140
+    assert p["width"]==1440 and p["height"]==1332
     assert p["visualInteractions"][:88]==b["visualInteractions"]
     assert len(p["visualInteractions"])==92
     assert len({(x["source"],x["target"]) for x in p["visualInteractions"]})==92
@@ -41,5 +49,5 @@ def main():
     widths=table["objects"]["columnWidth"];refs=[x["queryRef"] for x in table["query"]["queryState"]["Values"]["projections"]]
     assert [x["selector"]["metadata"] for x in widths]==refs
     assert sum(int(x["properties"]["value"]["expr"]["Literal"]["Value"][:-1]) for x in widths)==1148
-    print(json.dumps({"static":"PASS","visuals":52,"groups":6,"children":26,"preserved_queries":15,"interactions":92,"mobile":30},ensure_ascii=False))
+    print(json.dumps({"static":"PASS","visuals":52,"groups":6,"children":26,"preserved_queries":14,"equivalent_month_axis":1,"interactions":92,"mobile":30},ensure_ascii=False))
 if __name__=="__main__":main()
