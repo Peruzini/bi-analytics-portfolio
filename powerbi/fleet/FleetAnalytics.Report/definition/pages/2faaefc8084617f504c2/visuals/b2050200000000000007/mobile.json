@@ -7,5 +7,27 @@
     "height": 360,
     "z": 25000,
     "tabOrder": 25000
+  },
+  "objects": {
+    "categoryAxis": [
+      {
+        "properties": {
+          "fontSize": {
+            "expr": {
+              "Literal": {
+                "Value": "9D"
+              }
+            }
+          },
+          "maxMarginFactor": {
+            "expr": {
+              "Literal": {
+                "Value": "50L"
+              }
+            }
+          }
+        }
+      }
+    ]
   }
 }
