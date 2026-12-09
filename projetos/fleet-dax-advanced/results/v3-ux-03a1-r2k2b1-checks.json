@@ -1,0 +1,56 @@
+{
+  "source": "894b48cbe9165da94b1fc9d3c0704d8f03b9f8c8",
+  "date": "2026-12-08",
+  "ci": {
+    "run": 48135572715,
+    "result": "PASS"
+  },
+  "mobile": {
+    "nativeDesktopPreview": "PASS_targeted_visual_corrections",
+    "noteFullText": "Custo = combustível + manutenção.",
+    "table": {
+      "visibleColumns": [
+        "Equipamento",
+        "Realizado (t)",
+        "Meta (t)"
+      ],
+      "rowCount": 8,
+      "totalRow": true,
+      "nativeHeaderRefs": [
+        "Equipamento",
+        "Realizado (t)",
+        "Meta (t)",
+        "Desvio (t)",
+        "Aderência",
+        "Disponibilidade",
+        "Custo/t"
+      ],
+      "totalNative": [
+        "1.010.178,2",
+        "1.030.760,0",
+        "-20.581,8",
+        "98,0%",
+        "98,5%",
+        "R$ 44,05"
+      ],
+      "horizontalScrollbarVisible": true,
+      "horizontalScrollActivation": "INCONCLUSIVE_UIA_ScrollIntoView_did_not_move_horizontal_position"
+    },
+    "physicalPhone": "NOT_TESTED",
+    "captures": [
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b1-table.png",
+        "blob": "9ee606c2e9be603070ad200f4e2995cb1ad1c055"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b1-note.png",
+        "blob": "092a599de00c3f99ed432b85e7ade0fcd29fa12f"
+      }
+    ]
+  },
+  "remaining": [
+    "R2K2B2 accessibility",
+    "R2K2B3 lateral navigation"
+  ],
+  "decision": "Targeted mobile appearance PASS; actual horizontal scroll not independently demonstrated; no merge."
+}

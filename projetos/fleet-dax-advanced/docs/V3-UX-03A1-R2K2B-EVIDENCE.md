@@ -1,0 +1,5 @@
+# UX-03A1-R2K2B — Evidências parciais
+
+Candidato 4510ad7609e7ffb9a154b825eba2adea6b25ea93; CI [48121410447](https://github.com/Peruzini/bi-analytics-portfolio/actions/runs/48121410447) PASS. Cópia isolada R1 em Power BI Desktop. Capturas por ScrollItemPattern, sem forçar foco. Subtítulo, segmentações, reset, estado dos filtros, Hero (98,00%, barra, meta), desvio (-20.581,8 t), custo (R$ 44,05) e disponibilidade (98,55%) legíveis. Tabela de oito equipamentos e total exige rolagem horizontal; nota metodológica truncada. Sem teste em telefone físico. Transferência: 6 imagens registradas, omitidas: nenhuma.
+
+Tabulação: painel nativo originalmente invertido. Comando de compatibilização com ordem visual mostrou navegação, cabeçalho, filtros, KPIs, gráficos, tabela e rodapé, porém três botões ficaram após KPIs. Acionamento de Salvar não produziu alterações rastreadas; persistência e percurso efetivo não comprovados. Quatro hyperlinks reconhecidos; acionamento físico bloqueado pela guarda de foco. Não repetir testes anteriores aprovados. HOLD para replicação; nenhum merge ou alteração do candidato.

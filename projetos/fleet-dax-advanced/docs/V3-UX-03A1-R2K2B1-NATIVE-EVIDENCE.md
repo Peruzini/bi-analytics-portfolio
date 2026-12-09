@@ -1,0 +1,3 @@
+# R2K2B1 — Evidência nativa
+
+Candidato 894b48cbe9165da94b1fc9d3c0704d8f03b9f8c8. CI 48135572715 PASS. Cópia isolada em PID 40104. Capturas do Power BI Desktop confirmam três colunas legíveis simultaneamente, oito equipamentos, total e nota completa. Interface de acessibilidade lista os sete cabeçalhos e valores globais, e captura exibe barra horizontal. ScrollIntoView do cabeçalho final não moveu a posição horizontal; interação de rolagem não comprovada, sem forçar foco. Não testado em telefone físico. Correções visuais específicas aprovadas; pendências de tabulação, navegação lateral e comprovação de gesto horizontal permanecem. Sem merge ou replicação.

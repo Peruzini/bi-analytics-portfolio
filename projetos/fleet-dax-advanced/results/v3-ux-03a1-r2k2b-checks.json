@@ -1,0 +1,63 @@
+{
+  "source": "4510ad7609e7ffb9a154b825eba2adea6b25ea93",
+  "date": "2026-12-08",
+  "ci": {
+    "run": 48121410447,
+    "result": "PASS"
+  },
+  "mobile": {
+    "nativePreview": "PARTIAL_PASS",
+    "subtitle": "PASS",
+    "slicers": "PASS_VISUAL",
+    "reset": "PASS_VISUAL",
+    "filterStatus": "PASS_VISUAL",
+    "hero": "PASS_VISUAL",
+    "variance": "PASS_VISUAL",
+    "cost": "PASS_VISUAL",
+    "table": "HORIZONTAL_SCROLL_REQUIRED",
+    "footer": "TRUNCATED",
+    "all34RenderedIndividually": false,
+    "physicalDevice": "NOT_TESTED",
+    "captures": [
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-mobile-0.png",
+        "blob": "fc1fcd0b681daf6fd2734fd656a822d84dff3a02"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-reset.png",
+        "blob": "6299d51d999bce195e843e68b337392c6e1f7fc7"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-hero.png",
+        "blob": "57c99f0de54bb13cad4d92e35983c6de6f7754e0"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-desvio.png",
+        "blob": "bfb19db210c8a125e879a77296e7b0aa93eaa12d"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-custo.png",
+        "blob": "ee5bf35d1fe92b275e7fc23b9fae92525c45869f"
+      },
+      {
+        "path": "projetos/fleet-dax-advanced/results/v3-ux-03a1-r2k2b-tabela.png",
+        "blob": "af171406040afda0acffeb235ab739ebb655613b"
+      }
+    ],
+    "transferOmitted": []
+  },
+  "keyboard": {
+    "nativePaneBefore": "reverse reading sequence, footer first",
+    "nativeCommand": "Ter a ordem de tabulação compatível com a ordem visual",
+    "nativePaneAfter": "navigation group, title cards, slicers, buttons, KPIs, charts, table, footer",
+    "remaining": "three navigation buttons appear after KPI groups; actual keyboard traversal not verified",
+    "persisted": false,
+    "localTrackedChanges": 0
+  },
+  "navigation": {
+    "fourHyperlinksVisible": true,
+    "activation": "PENDING",
+    "reason": "Foreground guard prevented physical input"
+  },
+  "decision": "HOLD replication; no merge."
+}

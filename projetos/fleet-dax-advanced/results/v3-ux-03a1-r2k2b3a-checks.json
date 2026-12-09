@@ -1,0 +1,740 @@
+{
+  "date": "2026-12-09",
+  "source": "376bdd9e07b37fb0187455d7e0b7e2eb1737d4a7",
+  "localSavedSource": "80c40e0e2ecd0eb9756d0ee47f20fd007a8c524b",
+  "process": 37464,
+  "renderer": 45612,
+  "navigation": [
+    {
+      "target": "Performance",
+      "method": "Ctrl+click visible button center",
+      "before": "Otimizado para dispositivos móveis Visão Executiva",
+      "after": "Otimizado para dispositivos móveis Performance da Frota",
+      "result": "PASS_NATIVE_NAVIGATION",
+      "error": null,
+      "point": [
+        198,
+        368
+      ],
+      "hyperlink": "Navegação na página Performance — abrir página. Performance"
+    },
+    {
+      "target": "Manuten..o",
+      "method": "Ctrl+click visible button center",
+      "before": "Otimizado para dispositivos móveis Visão Executiva",
+      "after": "Otimizado para dispositivos móveis Manutenção & Pareto",
+      "result": "PASS_NATIVE_NAVIGATION",
+      "error": null,
+      "point": [
+        198,
+        406
+      ],
+      "hyperlink": "Navegação na página Manutenção — abrir página. Manutenção"
+    },
+    {
+      "target": "Criticidade",
+      "method": "Ctrl+click visible button center",
+      "before": "Otimizado para dispositivos móveis Visão Executiva",
+      "after": "Otimizado para dispositivos móveis Criticidade",
+      "result": "PASS_NATIVE_NAVIGATION",
+      "error": null,
+      "point": [
+        198,
+        443
+      ],
+      "hyperlink": "Navegação na página Criticidade — abrir página. Criticidade"
+    },
+    {
+      "target": "Vis.o Executiva",
+      "method": "Ctrl+click visible button center",
+      "before": "Otimizado para dispositivos móveis Visão Executiva",
+      "after": "Otimizado para dispositivos móveis Visão Executiva",
+      "result": "PASS_NATIVE_NAVIGATION",
+      "error": null,
+      "point": [
+        198,
+        330
+      ],
+      "hyperlink": "Navegação na página Visão Executiva — página atual. Visão Executiva"
+    }
+  ],
+  "keyboard": {
+    "forward": [
+      {
+        "index": 0,
+        "name": "Navegação na página Visão Executiva — página atual. Visão Executiva",
+        "type": "ControlType.Hyperlink",
+        "pid": 45612,
+        "rect": "139;300;119;58"
+      },
+      {
+        "index": 1,
+        "name": "Navegação na página Performance — abrir página. Performance",
+        "type": "ControlType.Hyperlink",
+        "pid": 45612,
+        "rect": "139;338;119;57"
+      },
+      {
+        "index": 2,
+        "name": "Navegação na página Manutenção — abrir página. Manutenção",
+        "type": "ControlType.Hyperlink",
+        "pid": 45612,
+        "rect": "139;376;119;58"
+      },
+      {
+        "index": 3,
+        "name": "Navegação na página Criticidade — abrir página. Criticidade",
+        "type": "ControlType.Hyperlink",
+        "pid": 45612,
+        "rect": "139;413;119;59"
+      },
+      {
+        "index": 4,
+        "name": " Visão Executiva",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;211;594;59"
+      },
+      {
+        "index": 5,
+        "name": " Meta, desvios e ativos que exigem ação.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;245;838;49"
+      },
+      {
+        "index": 6,
+        "name": " BASE SINTÉTICA | 2025–2026",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "885;215;235;54"
+      },
+      {
+        "index": 7,
+        "name": " Filtrar período nas quatro páginas.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;268;174;67"
+      },
+      {
+        "index": 8,
+        "name": " Filtrar tipo nas quatro páginas.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "464;268;176;67"
+      },
+      {
+        "index": 9,
+        "name": " Filtrar área nas quatro páginas.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "648;268;175;67"
+      },
+      {
+        "index": 10,
+        "name": " Filtrar equipamento nas quatro páginas.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "830;268;176;67"
+      },
+      {
+        "index": 11,
+        "name": "Limpar todas as segmentações Limpar filtros. Limpar filtros",
+        "type": "ControlType.Button",
+        "pid": 45612,
+        "rect": "1013;268;107;67"
+      },
+      {
+        "index": 12,
+        "name": " Quantidade de campos de filtro diretamente filtrados",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "849;311;271;49"
+      },
+      {
+        "index": 13,
+        "name": " 01 / RESULTADO E META",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;311;559;49"
+      },
+      {
+        "index": 14,
+        "name": "7 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;362;209;98"
+      },
+      {
+        "index": 15,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "499;362;177;98"
+      },
+      {
+        "index": 16,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "684;362;169;98"
+      },
+      {
+        "index": 17,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "860;362;126;98"
+      },
+      {
+        "index": 18,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "994;362;126;98"
+      },
+      {
+        "index": 19,
+        "name": " 02 / EVOLUÇÃO E DESVIOS",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;436;838;49"
+      },
+      {
+        "index": 20,
+        "name": "Produção mensal × meta (t) Produção mensal realizada e planejada em toneladas. Linha realizada sólida e meta tracejada quando suportado. Eixo de datas contínuo; todos os meses do contexto são mantidos.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;461;481;242"
+      },
+      {
+        "index": 21,
+        "name": "Desvio por equipamento (t) Desvio em toneladas frente à meta, ordenado do maior déficit à maior superação. Sinal negativo à esquerda de zero, positivo à direita. Valores exatos na tabela.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "770;461;350;242"
+      },
+      {
+        "index": 22,
+        "name": " 03 / DETALHE POR EQUIPAMENTO",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;678;838;50"
+      },
+      {
+        "index": 23,
+        "name": "3 itens",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;730;838;188"
+      },
+      {
+        "index": 24,
+        "name": " Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros.",
+        "type": "ControlType.Group",
+        "pid": 45612,
+        "rect": "282;896;838;48"
+      }
+    ],
+    "reverse": [
+      {
+        "index": 0,
+        "name": " Dados sintéticos · Custo = combustível + manutenção · Consulte o contexto dos filtros.",
+        "type": "ControlType.Group",
+        "rect": "282;896;838;48",
+        "matches": true
+      },
+      {
+        "index": 1,
+        "name": "3 itens",
+        "type": "ControlType.Group",
+        "rect": "282;730;838;188",
+        "matches": true
+      },
+      {
+        "index": 2,
+        "name": " 03 / DETALHE POR EQUIPAMENTO",
+        "type": "ControlType.Group",
+        "rect": "282;678;838;50",
+        "matches": true
+      },
+      {
+        "index": 3,
+        "name": "Desvio por equipamento (t) Desvio em toneladas frente à meta, ordenado do maior déficit à maior superação. Sinal negativo à esquerda de zero, positivo à direita. Valores exatos na tabela.",
+        "type": "ControlType.Group",
+        "rect": "770;461;350;242",
+        "matches": true
+      },
+      {
+        "index": 4,
+        "name": "Produção mensal × meta (t) Produção mensal realizada e planejada em toneladas. Linha realizada sólida e meta tracejada quando suportado. Eixo de datas contínuo; todos os meses do contexto são mantidos.",
+        "type": "ControlType.Group",
+        "rect": "282;461;481;242",
+        "matches": true
+      },
+      {
+        "index": 5,
+        "name": " 02 / EVOLUÇÃO E DESVIOS",
+        "type": "ControlType.Group",
+        "rect": "282;436;838;49",
+        "matches": true
+      },
+      {
+        "index": 6,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "rect": "994;362;126;98",
+        "matches": true
+      },
+      {
+        "index": 7,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "rect": "860;362;126;98",
+        "matches": true
+      },
+      {
+        "index": 8,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "rect": "684;362;169;98",
+        "matches": true
+      },
+      {
+        "index": 9,
+        "name": "4 itens",
+        "type": "ControlType.Group",
+        "rect": "499;362;177;98",
+        "matches": true
+      },
+      {
+        "index": 10,
+        "name": "7 itens",
+        "type": "ControlType.Group",
+        "rect": "282;362;209;98",
+        "matches": true
+      },
+      {
+        "index": 11,
+        "name": " 01 / RESULTADO E META",
+        "type": "ControlType.Group",
+        "rect": "282;311;559;49",
+        "matches": true
+      },
+      {
+        "index": 12,
+        "name": " Quantidade de campos de filtro diretamente filtrados",
+        "type": "ControlType.Group",
+        "rect": "849;311;271;49",
+        "matches": true
+      },
+      {
+        "index": 13,
+        "name": "Limpar todas as segmentações Limpar filtros. Limpar filtros",
+        "type": "ControlType.Button",
+        "rect": "1013;268;107;67",
+        "matches": true
+      },
+      {
+        "index": 14,
+        "name": " Filtrar equipamento nas quatro páginas.",
+        "type": "ControlType.Group",
+        "rect": "830;268;176;67",
+        "matches": true
+      },
+      {
+        "index": 15,
+        "name": " Filtrar área nas quatro páginas.",
+        "type": "ControlType.Group",
+        "rect": "648;268;175;67",
+        "matches": true
+      },
+      {
+        "index": 16,
+        "name": " Filtrar tipo nas quatro páginas.",
+        "type": "ControlType.Group",
+        "rect": "464;268;176;67",
+        "matches": true
+      },
+      {
+        "index": 17,
+        "name": " Filtrar período nas quatro páginas.",
+        "type": "ControlType.Group",
+        "rect": "282;268;174;67",
+        "matches": true
+      },
+      {
+        "index": 18,
+        "name": " BASE SINTÉTICA | 2025–2026",
+        "type": "ControlType.Group",
+        "rect": "885;215;235;54",
+        "matches": true
+      },
+      {
+        "index": 19,
+        "name": " Meta, desvios e ativos que exigem ação.",
+        "type": "ControlType.Group",
+        "rect": "282;245;838;49",
+        "matches": true
+      },
+      {
+        "index": 20,
+        "name": " Visão Executiva",
+        "type": "ControlType.Group",
+        "rect": "282;211;594;59",
+        "matches": true
+      },
+      {
+        "index": 21,
+        "name": "Navegação na página Criticidade — abrir página. Criticidade",
+        "type": "ControlType.Hyperlink",
+        "rect": "139;413;119;59",
+        "matches": true
+      },
+      {
+        "index": 22,
+        "name": "Navegação na página Manutenção — abrir página. Manutenção",
+        "type": "ControlType.Hyperlink",
+        "rect": "139;376;119;58",
+        "matches": true
+      },
+      {
+        "index": 23,
+        "name": "Navegação na página Performance — abrir página. Performance",
+        "type": "ControlType.Hyperlink",
+        "rect": "139;338;119;57",
+        "matches": true
+      },
+      {
+        "index": 24,
+        "name": "Navegação na página Visão Executiva — página atual. Visão Executiva",
+        "type": "ControlType.Hyperlink",
+        "rect": "139;300;119;58",
+        "matches": true
+      }
+    ],
+    "forwardStops": 25,
+    "reverseMatches": 25,
+    "scope": "Canvas root traversal from first navigation button to footer; not all controls within each visual traversed"
+  },
+  "nativeExpandedTabOrder": {
+    "total": 59,
+    "root": 26,
+    "children": 33,
+    "groups": [
+      {
+        "name": "Navegação | Fleet Analytics",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "KPI | Hero | Aderência",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Tabela",
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "KPI | Alerta | Desvio",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "KPI | Contextual | Produção",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "KPI | Padrão | Disponibilidade",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "KPI | Padrão | Custo",
+        "children": [
+          "Cartão",
+          "Cartão",
+          "Cartão",
+          "Caixa de texto"
+        ]
+      },
+      {
+        "name": "Tabela | Desempenho por equipamento",
+        "children": [
+          "Cartão",
+          "Tabela",
+          "Caixa de texto"
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "index": 0,
+        "name": "Navegação | Fleet Analytics"
+      },
+      {
+        "index": 1,
+        "name": "Cartão"
+      },
+      {
+        "index": 2,
+        "name": "Cartão"
+      },
+      {
+        "index": 3,
+        "name": "Cartão"
+      },
+      {
+        "index": 4,
+        "name": "Cartão"
+      },
+      {
+        "index": 5,
+        "name": "Cartão"
+      },
+      {
+        "index": 6,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 7,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 8,
+        "name": "Botão"
+      },
+      {
+        "index": 9,
+        "name": "Botão"
+      },
+      {
+        "index": 10,
+        "name": "Botão"
+      },
+      {
+        "index": 11,
+        "name": "Botão"
+      },
+      {
+        "index": 12,
+        "name": "Cartão"
+      },
+      {
+        "index": 13,
+        "name": "Cartão"
+      },
+      {
+        "index": 14,
+        "name": "Cartão"
+      },
+      {
+        "index": 15,
+        "name": "Segmentação de Dados"
+      },
+      {
+        "index": 16,
+        "name": "Segmentação de Dados"
+      },
+      {
+        "index": 17,
+        "name": "Segmentação de Dados"
+      },
+      {
+        "index": 18,
+        "name": "Segmentação de Dados"
+      },
+      {
+        "index": 19,
+        "name": "Botão"
+      },
+      {
+        "index": 20,
+        "name": "Cartão"
+      },
+      {
+        "index": 21,
+        "name": "Cartão"
+      },
+      {
+        "index": 22,
+        "name": "KPI | Hero | Aderência"
+      },
+      {
+        "index": 23,
+        "name": "Cartão"
+      },
+      {
+        "index": 24,
+        "name": "Cartão"
+      },
+      {
+        "index": 25,
+        "name": "Tabela"
+      },
+      {
+        "index": 26,
+        "name": "Cartão"
+      },
+      {
+        "index": 27,
+        "name": "Cartão"
+      },
+      {
+        "index": 28,
+        "name": "Cartão"
+      },
+      {
+        "index": 29,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 30,
+        "name": "KPI | Alerta | Desvio"
+      },
+      {
+        "index": 31,
+        "name": "Cartão"
+      },
+      {
+        "index": 32,
+        "name": "Cartão"
+      },
+      {
+        "index": 33,
+        "name": "Cartão"
+      },
+      {
+        "index": 34,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 35,
+        "name": "KPI | Contextual | Produção"
+      },
+      {
+        "index": 36,
+        "name": "Cartão"
+      },
+      {
+        "index": 37,
+        "name": "Cartão"
+      },
+      {
+        "index": 38,
+        "name": "Cartão"
+      },
+      {
+        "index": 39,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 40,
+        "name": "KPI | Padrão | Disponibilidade"
+      },
+      {
+        "index": 41,
+        "name": "Cartão"
+      },
+      {
+        "index": 42,
+        "name": "Cartão"
+      },
+      {
+        "index": 43,
+        "name": "Cartão"
+      },
+      {
+        "index": 44,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 45,
+        "name": "KPI | Padrão | Custo"
+      },
+      {
+        "index": 46,
+        "name": "Cartão"
+      },
+      {
+        "index": 47,
+        "name": "Cartão"
+      },
+      {
+        "index": 48,
+        "name": "Cartão"
+      },
+      {
+        "index": 49,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 50,
+        "name": "Cartão"
+      },
+      {
+        "index": 51,
+        "name": "Produção mensal × meta (t)"
+      },
+      {
+        "index": 52,
+        "name": "Desvio por equipamento (t)"
+      },
+      {
+        "index": 53,
+        "name": "Cartão"
+      },
+      {
+        "index": 54,
+        "name": "Tabela | Desempenho por equipamento"
+      },
+      {
+        "index": 55,
+        "name": "Cartão"
+      },
+      {
+        "index": 56,
+        "name": "Tabela"
+      },
+      {
+        "index": 57,
+        "name": "Caixa de texto"
+      },
+      {
+        "index": 58,
+        "name": "Cartão"
+      }
+    ],
+    "limitation": "Generic native labels verify sequence by visual type and position, not identity for every card; exact identifiers validated by prior static audit."
+  },
+  "remainingLimitations": [
+    "No screen-reader or exhaustive individual visual interaction certification",
+    "No physical mobile device test; horizontal-scroll gesture not independently confirmed in B1",
+    "Current-page button is no-op confirmation; no cross-page return via that button claimed"
+  ],
+  "decision": "PASS pilot navigation and scoped accessibility, release Design System replication; PR remains unmerged."
+}

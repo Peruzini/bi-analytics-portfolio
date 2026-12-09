@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "source": "80c40e0e2ecd0eb9756d0ee47f20fd007a8c524b",
+  "static": "PASS",
+  "buttons": [
+    {
+      "label": "Visão Executiva",
+      "visualId": "a103a100000000000003",
+      "pageId": "825c31049f384847c6ac",
+      "page": "Visão Executiva",
+      "action": "PageNavigation",
+      "enabled": true,
+      "hyperlinkRecognized": true,
+      "invoke": "CURRENT_PAGE_UNCHANGED_NOT_PROOF_OF_TRANSITION",
+      "enter": "NOT_TESTED",
+      "ctrlClick": "NOT_TESTED"
+    },
+    {
+      "label": "Performance",
+      "visualId": "a103a100000000000004",
+      "pageId": "2faaefc8084617f504c2",
+      "page": "Performance da Frota",
+      "action": "PageNavigation",
+      "enabled": true,
+      "hyperlinkRecognized": true,
+      "invoke": "NO_TRANSITION",
+      "enter": "TARGET_FOCUS_CONFIRMED_NO_TRANSITION",
+      "ctrlClick": "NOT_SENT_HIT_TEST_NOT_VERIFIED"
+    },
+    {
+      "label": "Manutenção",
+      "visualId": "a103a100000000000005",
+      "pageId": "4e55ab6fbe326c42fe0e",
+      "page": "Manutenção & Pareto",
+      "action": "PageNavigation",
+      "enabled": true,
+      "hyperlinkRecognized": true,
+      "invoke": "NO_TRANSITION",
+      "enter": "TARGET_FOCUS_CONFIRMED_NO_TRANSITION",
+      "ctrlClick": "NOT_SENT_HIT_TEST_NOT_VERIFIED"
+    },
+    {
+      "label": "Criticidade",
+      "visualId": "a103a100000000000006",
+      "pageId": "a036aa7e10b56ccb252d",
+      "page": "Criticidade",
+      "action": "PageNavigation",
+      "enabled": true,
+      "hyperlinkRecognized": true,
+      "invoke": "NO_TRANSITION",
+      "enter": "TARGET_FOCUS_CONFIRMED_NO_TRANSITION",
+      "ctrlClick": "NOT_SENT_HIT_TEST_NOT_VERIFIED"
+    }
+  ],
+  "native": "INCONCLUSIVE",
+  "nativeProcess": 26660,
+  "priorAccessibility": {
+    "rootOrderAfterReopen": "PASS_26_OF_26",
+    "completeKeyboardTraversal": "PENDING",
+    "innerGroups": "PENDING"
+  },
+  "decision": "HOLD; no PBIP changes; no merge; manual native Ctrl+click needed before inferring a button defect."
+}

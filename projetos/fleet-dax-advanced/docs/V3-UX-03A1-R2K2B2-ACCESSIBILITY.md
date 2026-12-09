@@ -1,0 +1,3 @@
+# UX-03A1-R2K2B2 — Ordem de tabulação
+
+O painel nativo de B1 enumerou 26 elementos raiz em ordem inversa aos valores serializados; o comando automático reordenou por posição visual, porém deixou três botões laterais após os KPIs. Candidato experimental com tabOrder decrescente em cada nível, 26 raízes + 33 filhos, sequência explícita navegação, cabeçalho, quatro filtros, reset, estado, KPIs, gráficos, tabela e nota. Valores únicos por grupo. Geometria, z, conteúdo, vínculos, mobile e modelo inalterados; auditoria compara JSON sem tabOrder com B1. Validação do painel nativo, percurso efetivo, salvamento e reabertura pendentes. Sem merge.

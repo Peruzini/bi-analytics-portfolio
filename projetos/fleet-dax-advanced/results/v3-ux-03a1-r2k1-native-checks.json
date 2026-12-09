@@ -1,0 +1,98 @@
+{
+  "status": "PARTIAL_NATIVE_HOLD",
+  "source": "3a6165dac1d1aa2b54197cede0a973225de56f62",
+  "date": "2026-12-08",
+  "isolation": {
+    "originalGitClean": true,
+    "copyGitCleanOnDisk": true,
+    "positionsOnDisk": 59,
+    "geometryDifferences": 0
+  },
+  "native": {
+    "opened": true,
+    "syntheticRefresh": true,
+    "baseline": {
+      "adherencePct": 98,
+      "production": 1010178.2,
+      "target": 1030760,
+      "variance": -20581.8,
+      "costPerTonne": 44.05
+    },
+    "typeTruck": {
+      "adherencePct": 96.28,
+      "production": 456864.2,
+      "target": 474500,
+      "variance": -17635.8
+    },
+    "syncToPerformanceViaPageTab": true,
+    "reset": {
+      "globalMetricsRestored": true,
+      "allFourTodosVisuallyConfirmed": true,
+      "staleUIATypeValueObserved": true
+    },
+    "sidebarHyperlinkInvoke": "INCONCLUSIVE",
+    "otherSlicersCurrentRun": "NOT_TESTED",
+    "currentGroupMoves": [
+      {
+        "group": "Alerta",
+        "original": 528,
+        "observed": 532,
+        "restored": 528,
+        "result": "PASS_UI"
+      },
+      {
+        "group": "Contextual",
+        "original": 792,
+        "observed": 796,
+        "restored": 792,
+        "result": "PASS_UI"
+      },
+      {
+        "group": "Hero",
+        "result": "INCONCLUSIVE_UI",
+        "reason": "Missing expander or unavailable spinner; retry stopped by foreground guard"
+      },
+      {
+        "group": "Disponibilidade",
+        "result": "INCONCLUSIVE_UI",
+        "reason": "Missing expander or unavailable spinner; retry stopped by foreground guard"
+      },
+      {
+        "group": "Custo",
+        "result": "INCONCLUSIVE_UI",
+        "reason": "Missing expander or unavailable spinner; retry stopped by foreground guard"
+      },
+      {
+        "group": "Tabela",
+        "result": "INCONCLUSIVE_UI",
+        "reason": "Missing expander or unavailable spinner; retry stopped by foreground guard"
+      },
+      {
+        "group": "Navegação",
+        "result": "INCONCLUSIVE_UI",
+        "reason": "Missing expander or unavailable spinner; retry stopped by foreground guard"
+      }
+    ],
+    "historicalLocalEvidence": {
+      "date": "2026-12-01",
+      "sixMovesRecordedPass": true,
+      "sourceCommitBinding": "not independently established",
+      "doesNotReplaceCurrentRun": true
+    },
+    "savedAndReopenedAfterMovement": false,
+    "mobileNative": "PENDING",
+    "accessibility": "PENDING",
+    "originalUnchanged": true
+  },
+  "static": {
+    "run": 48107808782,
+    "testsPassed": 14,
+    "audit": "PASS"
+  },
+  "screenshot": {
+    "path": "v3-ux-03a1-r2k1-native-reset.png",
+    "blob": "ef2bb2d9ed162eda7f828fbf2cd8b93a0eea18ca",
+    "scope": "isolated native desktop report after reset; before movement batch"
+  },
+  "decision": "HOLD replication; no changes to PBIP or main."
+}
