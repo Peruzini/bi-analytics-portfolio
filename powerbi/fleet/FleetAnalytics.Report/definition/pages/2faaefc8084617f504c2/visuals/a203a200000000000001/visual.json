@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a203a200000000000001",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "width": 192,
+    "height": 1140,
+    "z": 0,
+    "tabOrder": 26000
+  },
+  "visualGroup": {
+    "displayName": "Navegação | Fleet Analytics",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

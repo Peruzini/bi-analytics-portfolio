@@ -1,0 +1,20 @@
+name: UX-03A2 static acceptance
+on:
+  push:
+    branches: ['portfolio/v3-ux-03a2-performance-premium']
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m unittest discover -s tests -p test_ux03a1_pilot.py -v
+          python -m unittest discover -s tests -p test_fleet_functional.py -v
+          python tests/audit_ux03a2.py
