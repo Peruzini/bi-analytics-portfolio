@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-09",
+  "candidate": "6b40015dcdfba2681dfc24fec4f39a1b2b375f9f",
+  "desktopSource": "36b46e1f2b6e7e5079890a221df02c2b649b2459",
+  "ci": {
+    "status": "PASS",
+    "run": 48408402871
+  },
+  "static": {
+    "visuals": 52,
+    "groups": 6,
+    "children": 26,
+    "interactions": 92,
+    "mobile": 30,
+    "originalQueriesUnchanged": 14,
+    "monthlyCategoryEquivalent": "DimData.Inicio Mes UX"
+  },
+  "functional": {
+    "source": "6a6e70a25d7fd157f8a4912f3e3a83c2b8ce66eb",
+    "baseline": {
+      "utilization": "78,00%",
+      "productivity": "9,38",
+      "consumption": "7,62",
+      "hours": "107.742"
+    },
+    "typeTruck": {
+      "utilization": "77,94%",
+      "productivity": "8,48",
+      "consumption": "7,97",
+      "hours": "53.900"
+    },
+    "reset": "PASS: baseline restored"
+  },
+  "desktop": {
+    "utilization": "PASS eight bars",
+    "monthly": "PASS continuous axis",
+    "table": "PASS eight rows and total",
+    "scatter": "PASS eight points and references"
+  },
+  "mobile": {
+    "header": "PASS",
+    "filters": "PASS visually sampled",
+    "kpis": "PASS all four values and contexts",
+    "scatter": "PASS full title and eight marks; automatic label density can omit individual labels",
+    "bar": "PASS all eight complete names and percentages",
+    "line": "PASS continuous series with sparse ticks",
+    "table": "PASS eight rows and total; three columns visible simultaneously; seven fields retained; horizontal scrolling intended, gesture not independently tested; productivity heading wraps midword",
+    "footer": "PASS full methodology",
+    "physicalDevice": "NOT_TESTED"
+  },
+  "decision": "PASS scoped visual and representative filter/reset acceptance; no merge or comprehensive accessibility certification",
+  "captures": [
+    {
+      "path": "projetos/fleet-dax-advanced/results/v3-ux-03a2-r2-desktop.png",
+      "blob": "aa8227d22446f63d86f3f3ba205b9bbb61fdc882",
+      "source": "36b46e1f2b6e7e5079890a221df02c2b649b2459"
+    },
+    {
+      "path": "projetos/fleet-dax-advanced/results/v3-ux-03a2-r2-final-scatter.png",
+      "blob": "5df8b4bf7b9df96e76396ce15bec3611db5e8a31",
+      "source": "6b40015dcdfba2681dfc24fec4f39a1b2b375f9f"
+    },
+    {
+      "path": "projetos/fleet-dax-advanced/results/v3-ux-03a2-r2-final-bar.png",
+      "blob": "dd766ebf74b2a5b9bc77279f5fdd390aac30bc5f",
+      "source": "6b40015dcdfba2681dfc24fec4f39a1b2b375f9f"
+    },
+    {
+      "path": "projetos/fleet-dax-advanced/results/v3-ux-03a2-r2-mobile-line.png",
+      "blob": "c0e4f568f0f8774ec9cd6584a952292f05930589",
+      "source": "36b46e1f2b6e7e5079890a221df02c2b649b2459"
+    },
+    {
+      "path": "projetos/fleet-dax-advanced/results/v3-ux-03a2-r2-mobile-footer.png",
+      "blob": "659dcc76f7f94717cfda9fc15abec37b9b759d9d",
+      "source": "36b46e1f2b6e7e5079890a221df02c2b649b2459"
+    }
+  ],
+  "missing": []
+}

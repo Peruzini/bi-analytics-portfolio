@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a203a200000000000022",
+  "position": {
+    "x": 519,
+    "y": 196,
+    "width": 291,
+    "height": 140,
+    "z": 13000,
+    "tabOrder": 10000
+  },
+  "visualGroup": {
+    "displayName": "KPI | Produtividade (t/h)",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

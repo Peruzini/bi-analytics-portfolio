@@ -1,0 +1,3 @@
+# UX-03A2 — Redesign premium da Performance da Frota
+
+Base homologada: 0f289d3. Reaproveitamento da navegação, tokens, segmentações, reset, estado dos filtros, superfície dos KPIs, gráficos e tabela. Mantidos os 15 IDs e consultas originais, quatro grupos de sincronização e 88 interações. Quatro interações adicionais para o estado dos filtros. Quatro KPIs, três gráficos e sete colunas da tabela mantidos. Seis agrupamentos nativos: navegação, quatro KPIs e tabela. Canvas 1440 x 1140, mobile com 30 componentes em coluna única. Textos específicos em caixas de texto nativas, sem acrescentar medidas nem alterar o modelo. Página executiva preservada. Candidato sujeito à inspeção nativa, contraste, renderização, interações e mobile; sem merge.

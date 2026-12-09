@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "a203a200000000000032",
+  "position": {
+    "x": 216,
+    "y": 982,
+    "width": 1200,
+    "height": 308,
+    "z": 20000,
+    "tabOrder": 2000
+  },
+  "visualGroup": {
+    "displayName": "Tabela | Desempenho operacional",
+    "groupMode": "ScaleMode",
+    "objects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
   "name": "b2050200000000000002",
   "position": {
-    "x": 24,
-    "y": 70,
-    "width": 1392,
-    "height": 27,
+    "x": 216,
+    "y": 64,
+    "width": 1200,
+    "height": 30,
     "z": 2000,
-    "tabOrder": 2000
+    "tabOrder": 20000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,11 +19,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "Quais equipamentos entregam mais produção por hora e utilizam melhor o tempo disponível?",
+                    "value": "Eficiência, produtividade e consumo por equipamento.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "16px",
-                      "color": "#334155"
+                      "fontSize": "14px",
+                      "color": "#475569"
                     }
                   }
                 ],
@@ -80,7 +80,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Quais equipamentos entregam mais produção por hora e utilizam melhor o tempo disponível?'"
+                  "Value": "'Eficiência, produtividade e consumo por equipamento.'"
                 }
               }
             }
